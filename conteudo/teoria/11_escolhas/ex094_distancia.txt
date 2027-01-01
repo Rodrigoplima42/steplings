@@ -1,0 +1,25 @@
+Distância de edição
+
+Também chamada de distância de Levenshtein, por causa do matemático russo que a
+estudou em 1965. É o que está por trás de "você quis dizer...?".
+
+As três vizinhas correspondem às três mudanças:
+
+    de cima           apagar uma letra de a
+    da esquerda       pôr uma letra de b
+    da diagonal       trocar uma pela outra
+
+A primeira linha e a primeira coluna também fazem sentido: para ir de um texto
+vazio até "abc", são 3 letras a pôr.
+
+O próprio Python usa algo parecido. Escreva pirnt("oi") e ele pergunta: "Did
+you mean: 'print'?".
+
+O custo é O(tamanho de a × tamanho de b). Para palavras, é instantâneo. Para
+dois livros inteiros, já seria demais.
+
+Você vai usar esta função no projeto final, para entender nomes de lugares
+digitados com erro.
+
+Onde se erra: considerar que inverter duas letras, como em "csaa", é um erro
+só. Aqui conta como 2. Há uma variação do algoritmo que trata esse caso.

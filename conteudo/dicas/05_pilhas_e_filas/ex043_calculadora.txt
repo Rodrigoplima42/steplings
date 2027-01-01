@@ -1,0 +1,5 @@
+Em "7 2 -", o 7 entra e depois o 2. Qual dos dois está em cima da pilha?
+~
+O primeiro pop devolve o número da direita da conta. O segundo devolve o da esquerda.
+~
+Troque as duas linhas de ordem: primeiro b = pilha.pop(), depois a = pilha.pop()

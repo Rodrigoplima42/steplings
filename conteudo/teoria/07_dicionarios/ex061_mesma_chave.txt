@@ -1,0 +1,24 @@
+O que falta para um dicionário de verdade
+
+Esta tabela já funciona como um dicionário simples. O do Python faz mais duas
+coisas importantes.
+
+A primeira é crescer. Com 8 gavetas e mil itens, cada gaveta teria mais de 100,
+e a procura ficaria lenta. Quando o armário enche, o Python cria outro maior e
+muda tudo de lugar. Como o número da gaveta depende do tamanho, cada chave
+precisa ser calculada de novo:
+
+    100 % 8      # 4
+    100 % 16     # 4
+    108 % 8      # 4
+    108 % 16     # 12
+
+Isso é raro, e o custo se dilui: guardar continua O(1) na média.
+
+A segunda é lembrar a ordem de chegada das chaves.
+
+Os métodos __setitem__ e __getitem__ permitiriam escrever tabela["ana"] = 5 na
+nossa classe também.
+
+Onde se erra: usar um objeto que muda como chave. A conta daria outro número
+depois da mudança, e o item ficaria perdido na gaveta antiga.

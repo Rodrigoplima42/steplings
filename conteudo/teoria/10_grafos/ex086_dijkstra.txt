@@ -1,0 +1,25 @@
+O algoritmo de Dijkstra
+
+É a busca em largura com uma fila de prioridade no lugar da fila comum. Em vez
+de "quem chegou primeiro", sai "quem está mais perto".
+
+    A --5-- B         direto: 5
+    A --1-- C --2-- B      por C: 3
+
+Por que dá certo? Quando o lugar mais próximo é atendido, não pode existir um
+atalho escondido: qualquer outro caminho passaria por um lugar mais longe.
+
+Isso só vale se nenhum tempo for negativo. Se uma estrada devolvesse minutos, a
+garantia cairia.
+
+O mesmo lugar pode entrar na fila mais de uma vez, com tempos diferentes. O
+continue ignora as versões velhas.
+
+O holandês Edsger Dijkstra contou que inventou este algoritmo em 20 minutos, em
+1956, tomando café com a noiva, sem papel nem lápis.
+
+Os aplicativos de mapas usam versões aceleradas dele. É o que você vai fazer no
+projeto final.
+
+Onde se erra: parar assim que o destino entra na fila. Só vale quando ele sai
+dela.

@@ -1,0 +1,20 @@
+Escolher uma boa chave
+
+Agrupar é sempre a mesma receita: calcule uma chave para cada item, e os que
+têm a mesma chave caem juntos. Todo o segredo está na chave:
+
+    por tamanho                len(palavra)
+    por primeira letra         palavra[0]
+    por mês de nascimento      data.month
+    por letras                 as letras em ordem
+
+O setdefault devolve a lista daquela chave e, se não há nenhuma, cria uma
+vazia antes:
+
+    grupos.setdefault("a", []).append("ana")
+
+A chave precisa ser algo que não muda: texto, número ou tupla. Uma lista não
+serve, porque, se mudasse depois, o dicionário não a acharia mais.
+
+Onde se erra: usar um conjunto de letras como chave. O set("arara") e o
+set("ar") são iguais, porque conjuntos não contam repetições.

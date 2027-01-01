@@ -1,0 +1,6 @@
+Aperte v. Quantos nomes a função olha antes de responder?
+~
+O recuo diz a que bloco a linha pertence. Do jeito que está, o return -1 roda no fim da
+primeira volta.
+~
+Tire 4 espaços do começo do return -1, para ele ficar alinhado com o for.

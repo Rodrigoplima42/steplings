@@ -1,0 +1,23 @@
+Meia ordem já ajuda
+
+A busca binária pede uma lista em ordem, mas o que ela usa de verdade é só
+isto: a cada passo, saber com certeza que lado jogar fora.
+
+Em uma lista girada há duas partes em ordem, com uma queda no meio:
+
+    4  5  6  7 | 1  2  3
+
+Uma comparação entre o meio e o fim diz de que lado está a queda. É o
+suficiente.
+
+Desenhar a lista como uma subida que cai de repente ajuda a ver:
+
+          7
+       6
+    5                3
+                  2
+               1
+
+Onde se erra: comparar com o começo parece dar no mesmo, mas não dá. Se a
+lista não foi girada, o meio também é maior que o começo, e os dois casos se
+confundem.

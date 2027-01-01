@@ -1,0 +1,23 @@
+Uma árvore sem setas
+
+Se a árvore é preenchida andar por andar, sem buracos, não é preciso guardar
+quem é filho de quem. A posição já diz:
+
+    posições        0
+                1       2
+              3   4   5   6
+
+    pai de i            (i - 1) // 2
+    filhos de i         2 * i + 1  e  2 * i + 2
+
+O heap não está em ordem: ele só garante que o pai é menor que os filhos. Isso
+é mais barato de manter e basta para saber quem é o menor.
+
+    ver o menor       O(1)
+    pôr um item       O(log n), sobe no máximo a altura
+    tirar o menor     O(log n), o último vai para o alto e desce
+
+Daí sai mais uma ordenação, o heapsort: ponha tudo e tire um por um.
+
+Onde se erra: trocar os itens e esquecer de mudar o i. O item já está em outro
+lugar, e a função continua olhando o antigo.

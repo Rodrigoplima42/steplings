@@ -1,0 +1,19 @@
+Preparar para responder rápido
+
+São dois jeitos de responder a 200 perguntas sobre 1.000 dias:
+
+    somar a cada pergunta      200 × 1.000 = 200.000 passos
+    preparar o acumulado       1.000 + 200 =   1.200 passos
+
+É como o velocímetro de um carro: para saber quanto você andou em uma viagem,
+não é preciso contar cada metro. Basta o número do painel no fim menos o do
+começo.
+
+Preparar os dados uma vez, para responder muitas vezes, é uma das ideias mais
+usadas em programação. Os índices de um banco de dados fazem isso.
+
+O zero no começo do acumulado evita um caso especial. Sem ele, um trecho que
+começa no dia 0 precisaria de um if.
+
+Onde se erra: se uma venda mudar depois, todo o acumulado dali em diante fica
+errado. A técnica é boa quando os dados não mudam.

@@ -1,0 +1,7 @@
+Aperte v e vá até o fim. Quem tem 165 entra entre o 160 e o 170. Que seta está no 170, que é
+quem vai dar lugar?
+~
+Tudo o que está antes do inicio é menor que a altura nova. Tudo o que está depois do fim é
+maior ou igual.
+~
+A última linha: return inicio

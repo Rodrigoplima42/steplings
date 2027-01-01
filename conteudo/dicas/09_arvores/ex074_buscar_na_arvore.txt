@@ -1,0 +1,6 @@
+Você procura o 6, e o nó vale 4. O 6 pode estar à esquerda, onde ficam os menores que 4?
+~
+Troque o or por uma decisão: um if para um lado, e o que sobra para o outro.
+~
+Três linhas: if procurado < no.valor: com return existe(no.esquerda, procurado) dentro e,
+depois do if, return existe(no.direita, procurado)

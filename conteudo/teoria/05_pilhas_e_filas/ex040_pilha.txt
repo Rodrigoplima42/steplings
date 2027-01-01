@@ -1,0 +1,21 @@
+O último a entrar é o primeiro a sair
+
+Uma pilha tem só três operações: pôr, tirar e olhar o topo. Parece pouco, mas a
+limitação é a vantagem: quem lê o código sabe que ninguém mexe no meio.
+
+Com uma lista do Python, as três são O(1), porque tudo acontece no fim:
+
+    livros = []
+    livros.append("Dom Casmurro")
+    livros.append("Vidas Secas")
+    livros[-1]          # "Vidas Secas", e continua lá
+    livros.pop()        # "Vidas Secas", e sai
+
+A classe deste exercício só dá nomes mais claros a isso. No dia a dia, a lista
+sozinha basta.
+
+O próprio Python usa uma pilha para saber para onde voltar quando uma função
+termina. É ela que aparece nas mensagens de erro.
+
+Onde se erra: olhar ou tirar de uma pilha vazia dá IndexError. Antes, confira
+com if livros.

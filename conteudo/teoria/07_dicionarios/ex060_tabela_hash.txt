@@ -1,0 +1,20 @@
+Tabela hash
+
+A conta que transforma a chave em número se chama função de hash. O Python tem
+a dele:
+
+    hash("ana")       # um número enorme
+    hash("ana") % 8   # uma gaveta
+
+Duas chaves podem cair na mesma gaveta. Isso é uma colisão, e é normal: "roma"
+e "amor" têm as mesmas letras e, na nossa conta, a mesma soma. Por isso cada
+gaveta guarda uma lista, e no fim ainda se compara a chave.
+
+Uma boa função de hash espalha bem. A nossa é fraca justamente porque ignora a
+ordem das letras.
+
+Com as chaves bem espalhadas, cada gaveta tem um ou dois itens, e achar é O(1).
+Se todas caíssem na mesma, seria uma lista comum, O(n).
+
+Onde se erra: esperar que hash("ana") dê o mesmo número em dois programas. Para
+textos, o Python sorteia a conta a cada vez que abre, por segurança.

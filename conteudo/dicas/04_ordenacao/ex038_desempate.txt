@@ -1,0 +1,6 @@
+Com reverse=True, os pontos ficariam certos, mas os nomes também sairiam ao contrário: Rui
+antes de Bia. É preciso inverter só os pontos.
+~
+O sorted põe o menor primeiro. Qual é menor: -9 ou -7?
+~
+Ponha um sinal de menos nos pontos: key=lambda t: (-t[1], t[0])

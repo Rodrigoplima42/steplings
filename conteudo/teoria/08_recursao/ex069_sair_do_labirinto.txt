@@ -1,0 +1,20 @@
+Tentativa e erro
+
+A técnica se chama backtracking, que quer dizer "voltar atrás":
+
+    faça uma escolha
+    tente resolver o resto
+    se não der, desfaça a escolha e tente a próxima
+
+A última linha é a que mais se esquece. O caminho é uma lista só, dividida por
+todas as chamadas. Quem anota precisa apagar.
+
+É como João e Maria com as pedrinhas, só que recolhendo as que caíram no
+caminho errado.
+
+O caminho achado não é o menor: é o primeiro que deu certo. Para o menor,
+existe a busca em largura, que você vai ver nos grafos.
+
+Onde se erra: conferir se um lugar já está no caminho é o que impede o ratinho
+de andar em círculos. Sem isso, ele vai e volta entre duas casas até dar
+RecursionError.

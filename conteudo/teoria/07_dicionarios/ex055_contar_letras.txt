@@ -1,0 +1,24 @@
+Uma gaveta para cada coisa
+
+Contar com um dicionário passa pelo texto uma vez: O(n). O caminho ingênuo,
+chamar palavra.count(letra) para cada letra, percorre tudo de novo a cada vez.
+
+Há três jeitos comuns de lidar com a primeira vez:
+
+    contas.get(cor, 0) + 1
+
+    from collections import defaultdict
+    contas = defaultdict(int)        # o que não existe começa em 0
+
+    from collections import Counter
+    Counter(["azul", "rosa", "azul"])
+    # Counter({"azul": 2, "rosa": 1})
+
+O Counter é o mais prático, e ainda tem most_common(3), com os três que mais
+aparecem.
+
+Contagens resolvem muitas perguntas: a palavra mais usada, o voto vencedor, se
+dois textos têm as mesmas letras.
+
+Onde se erra: escrever contas.get(letra, 0) += 1. O get devolve um valor, e não
+um lugar onde guardar. É preciso atribuir a contas[letra].

@@ -1,0 +1,7 @@
+Escreva no papel os pares que o programa conta com 3 pessoas. Quais sobram?
+~
+Quando a é 1, o par com o 0 já foi contado. O b pode começar logo depois do a.
+~
+range(começo, fim) começa em um número que você escolhe.
+~
+A linha certa é: for b in range(a + 1, pessoas):

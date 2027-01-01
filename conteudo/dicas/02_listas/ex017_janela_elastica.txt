@@ -1,0 +1,6 @@
+Aperte v. O while tira sempre a mesma letra da janela. Em "abcabd", o que deveria
+acontecer depois que o primeiro "a" sai?
+~
+O inicio marca a primeira letra da janela. Se ela saiu, a janela agora começa na seguinte.
+~
+A linha que falta: inicio += 1

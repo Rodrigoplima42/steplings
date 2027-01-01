@@ -1,0 +1,7 @@
+Em uma lista, quando o primeiro sai, todos os outros mudam de lugar. O deque não precisa
+disso.
+~
+Um deque se cria como uma lista: deque(chegada). E o método que tira do começo é o popleft,
+"tirar da esquerda".
+~
+São duas linhas: fila = deque(chegada) e atendidos.append(fila.popleft())

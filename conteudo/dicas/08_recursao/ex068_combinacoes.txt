@@ -1,0 +1,6 @@
+Sem o pão, as combinações são [] e ["queijo"]. Com o pão, são ["pão"] e ["pão", "queijo"].
+O que muda de um grupo para o outro?
+~
+Para juntar duas listas: [primeiro] + c. Faça isso para cada c de sem_ele.
+~
+A linha certa é: com_ele = [[primeiro] + c for c in sem_ele]

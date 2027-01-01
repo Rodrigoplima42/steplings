@@ -1,0 +1,5 @@
+Em "arado", a primeira letra é "a" e a última é "o". Já dá para dar a resposta?
+~
+As letras das pontas são palavra[esquerda] e palavra[direita]. Compare-as com !=
+~
+Duas linhas: if palavra[esquerda] != palavra[direita]: e, dentro, return False

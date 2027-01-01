@@ -1,0 +1,6 @@
+O erro é IndexError: a função pediu uma posição que não existe. Em uma lista de 4 itens, a
+última é a 3. O que acontece com i + 1 quando i é 3?
+~
+O laço precisa dar uma volta a menos.
+~
+A linha certa é: for i in range(len(lista) - 1):

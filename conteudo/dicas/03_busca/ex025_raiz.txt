@@ -1,0 +1,5 @@
+Com n igual a 30, se o 3 serve (9 não passa de 30), interessa testar o 2 ou o 4?
+~
+Para olhar só os maiores que o meio, quem muda é o inicio.
+~
+No lugar da linha marcada: inicio = meio + 1

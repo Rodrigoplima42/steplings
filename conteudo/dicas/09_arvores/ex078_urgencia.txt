@@ -1,0 +1,5 @@
+O min olha todos, e o remove também. Com 400 pacientes, isso se repete 400 vezes.
+~
+O heappop faz as duas coisas: tira o menor da fila e o devolve.
+~
+No lugar das duas linhas: paciente = heappop(fila)

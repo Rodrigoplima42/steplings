@@ -1,0 +1,5 @@
+De 21 para 201 passos, são quase 10 vezes mais. Em que linha da tabela isso cai?
+~
+Falta um if parecido com o de cima, com 50 no lugar de 5.
+~
+São duas linhas: if vezes < 50: e, dentro dele, return "O(n)"

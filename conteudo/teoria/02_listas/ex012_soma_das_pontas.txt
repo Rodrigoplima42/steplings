@@ -1,0 +1,18 @@
+Por que não se perde nenhum par
+
+Parece mágica: em uma passada só, a função não deixa escapar nenhum par. O
+motivo é a ordem.
+
+Se o menor somado ao maior já passa do alvo, então o maior passa do alvo com
+qualquer outro também. Ele não serve para ninguém e pode ser descartado. Do
+outro lado, vale o mesmo para o menor.
+
+Cada volta descarta um número com certeza, e em n voltas acabou: O(n). Comparar
+todos com todos seria O(n²).
+
+    itens     todos com todos    duas pontas
+    1.000             500 mil          1.000
+
+Onde se erra: usar isso em uma lista fora de ordem. Aí o descarte não vale.
+Nesse caso, ou se ordena antes, ou se usa um dicionário, que aparece mais
+adiante.

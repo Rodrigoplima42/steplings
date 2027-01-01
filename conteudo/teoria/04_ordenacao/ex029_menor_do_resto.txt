@@ -1,0 +1,16 @@
+Guardar a posição, e não o valor
+
+Se você guarda só o valor, sabe qual é o menor, mas não onde ele está. Com a
+posição, tem os dois: lista[menor] é o valor.
+
+O mesmo vale quando o que interessa é outra coisa ligada ao item, como o nome
+de quem tem a menor nota:
+
+    notas = {"Ana": 8, "Rui": 5, "Bia": 9}
+    min(notas, key=notas.get)          # "Rui"
+
+O key diz ao min o que comparar, mas o que ele devolve é o próprio item.
+
+Onde se erra: começar com menor = 0 mesmo quando a busca parte de outra
+posição. Ou começar com um valor "bem grande", como 999: um dia aparece um
+número maior do que ele.

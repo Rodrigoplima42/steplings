@@ -1,0 +1,22 @@
+Grafos de duas cores
+
+Um grafo que se divide assim se chama bipartido. A regra é curiosa: dá para
+dividir sempre que não existe uma volta com número ímpar de pontos. Um triângulo
+não dá. Um quadrado dá.
+
+    a - b         1 - 2
+    |   |    ->   |   |
+    d - c         2 - 1
+
+Muitos problemas têm essa forma: alunos e cursos, motoristas e corridas,
+pessoas e vagas. As ligações sempre vão de um grupo para o outro.
+
+E com três cores? O problema muda completamente: ninguém conhece um algoritmo
+rápido que funcione sempre. É um dos exemplos mais famosos de como uma pequena
+mudança na pergunta torna tudo difícil.
+
+O laço de fora existe porque o grafo pode ter partes separadas. Cada parte
+começa com um time 1 próprio.
+
+Onde se erra: começar por uma pessoa só. As partes que ela não alcança nunca
+são conferidas.

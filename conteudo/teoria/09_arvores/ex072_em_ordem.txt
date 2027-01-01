@@ -1,0 +1,19 @@
+Três jeitos de passear
+
+Mudar o lugar de uma palavra muda o passeio, e cada um tem o seu uso:
+
+    nó, esquerda, direita     pré-ordem     copiar uma árvore
+    esquerda, nó, direita     em ordem      ler em ordem crescente
+    esquerda, direita, nó     pós-ordem     apagar, somar tamanhos
+
+Para calcular o tamanho de uma pasta, é preciso saber antes o de cada pasta de
+dentro. Isso é pós-ordem.
+
+O índice de um livro é pré-ordem: o capítulo vem antes das suas partes.
+
+Os três visitam cada nó uma vez: O(n). Esta versão, que soma listas, copia
+alguns itens mais de uma vez. Para árvores grandes, é melhor passar uma lista
+só para todas as chamadas e usar append.
+
+Onde se erra: esperar que "em ordem" ordene qualquer árvore. Ele só dá os
+valores em ordem se a árvore foi montada com os menores à esquerda.

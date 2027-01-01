@@ -1,0 +1,9 @@
+Aperte v: o ratinho segue um corredor até o fim antes de olhar os outros. Ele chega ao
+queijo, mas por um caminho mais longo.
+~
+O pop tira o último que entrou, como em uma pilha. Em uma fila de verdade, quem sai é o
+primeiro que entrou.
+~
+A fila é um deque, que sabe tirar dos dois lados: pop tira do fim, e popleft, do começo.
+~
+A linha certa é: lugar = fila.popleft()

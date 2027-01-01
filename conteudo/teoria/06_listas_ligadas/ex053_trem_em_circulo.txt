@@ -1,0 +1,18 @@
+O algoritmo de Floyd
+
+Por que a lebre não pula por cima da tartaruga? Dentro do círculo, a distância
+entre as duas diminui exatamente 1 a cada passo: 4, 3, 2, 1, 0. Uma hora elas
+se encontram.
+
+O jeito mais óbvio seria anotar em um conjunto os nós já visitados e parar no
+primeiro repetido. Funciona, mas gasta memória para cada nó. Com a tartaruga e
+a lebre, são só duas variáveis, não importa o tamanho.
+
+    conjunto               memória O(n)
+    tartaruga e lebre      memória O(1)
+
+Serve também fora das listas: qualquer processo em que cada estado leva a um
+próximo pode entrar em círculo, como um jogo que repete a mesma jogada.
+
+Onde se erra: comparar os valores com == em vez dos nós com is. Dois vagões
+diferentes podem ter o mesmo valor, e a função veria um círculo onde não há.

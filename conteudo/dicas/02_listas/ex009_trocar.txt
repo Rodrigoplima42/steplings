@@ -1,0 +1,7 @@
+Você tem um copo de café e um de suco, e quer trocar os líquidos. Sem um terceiro copo,
+não dá. O que faz o papel do terceiro copo?
+~
+Pode ser uma variável que guarda lista[a] antes de ele ser apagado. Ou o atalho do Python,
+que troca os dois ao mesmo tempo: x, y = y, x
+~
+Em uma linha só: lista[a], lista[b] = lista[b], lista[a]

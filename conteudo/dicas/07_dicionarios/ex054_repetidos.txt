@@ -1,0 +1,8 @@
+Imagine que você está na porta com uma folha de papel. O que anota quando cada pessoa entra?
+~
+Um laço só: para cada nome, veja se ele já foi anotado. Se foi, é repetido. Se não, anote.
+~
+A anotação precisa ser um conjunto, criado com set(). Em uma lista, o "in" olha nome por
+nome, e os passos voltam.
+~
+Dentro do laço: if nome in vistos: return True. Depois do if: vistos.add(nome).

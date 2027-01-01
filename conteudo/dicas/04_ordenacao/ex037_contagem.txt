@@ -1,0 +1,5 @@
+Se quantas[7] vale 2, o 7 precisa entrar duas vezes na resposta.
+~
+Troque o if por um laço que dê quantas[nota] voltas. Com 0, ele não dá nenhuma.
+~
+A linha certa é: for _ in range(quantas[nota]):

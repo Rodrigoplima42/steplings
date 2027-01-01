@@ -1,0 +1,7 @@
+Teste com [1, 2, 3, 4, 5], que não foi girada. O meio é maior que o primeiro, e a função vai
+para a direita, para longe do 1.
+~
+Olhe a lista [4, 5, 6, 7, 1, 2, 3]. O 7, no meio, é maior que o 3, do fim. Isso só acontece
+se a lista "cai" em algum ponto entre os dois.
+~
+A linha certa é: if lista[meio] > lista[fim]:

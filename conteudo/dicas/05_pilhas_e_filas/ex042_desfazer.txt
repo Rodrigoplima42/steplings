@@ -1,0 +1,6 @@
+Depois de "oi" e " mundo", a pilha antes guarda "" e "oi". Desfazer deve voltar para qual
+dos dois?
+~
+O pop faz duas coisas: tira o último da pilha e o devolve. É o que se precisa.
+~
+No lugar do pass: texto = antes.pop()

@@ -1,0 +1,5 @@
+Se as duas andam juntas, onde a tartaruga está quando a lebre chega ao fim?
+~
+O próximo do próximo é lebre.proximo.proximo. A condição do laço já garante que ele existe.
+~
+A linha certa é: lebre = lebre.proximo.proximo

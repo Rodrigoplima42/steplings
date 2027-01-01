@@ -1,0 +1,23 @@
+Confiar na chamada
+
+Tentar seguir na cabeça cada movimento com 5 discos é impossível. Com a
+recursão, não é preciso: suponha que a função já sabe mover n - 1 discos. O que
+falta? Só o maior.
+
+O número de movimentos dobra a cada disco, mais um:
+
+    discos        movimentos
+    1                      1
+    2                      3
+    3                      7
+    10                 1.023
+    64      18 quintilhões
+
+É O(2ⁿ), um crescimento terrível. E aqui não há saída: está provado que esse é
+o mínimo.
+
+Conta a lenda que monges movem uma torre de 64 discos, e que o mundo acaba
+quando terminarem. A um movimento por segundo, levariam 585 bilhões de anos.
+
+Onde se erra: confundir os nomes com os pinos. Dentro de cada chamada, "origem"
+é um pino diferente.

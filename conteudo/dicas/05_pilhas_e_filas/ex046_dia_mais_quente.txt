@@ -1,0 +1,5 @@
+Com 22, 21, 20 e depois 25: o dia de 25 graus é a resposta para quantos dias?
+~
+O if roda no máximo uma vez. Que outra palavra repete enquanto a condição for verdadeira?
+~
+Troque a palavra if por while. O resto da linha fica igual.

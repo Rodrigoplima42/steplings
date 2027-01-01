@@ -1,0 +1,5 @@
+Aperte v. A lista contar nunca esvazia: os mesmos nomes entram de novo.
+~
+O sabem é um conjunto. Para pôr alguém nele, use add.
+~
+A linha que falta, antes do append: sabem.add(amigo)

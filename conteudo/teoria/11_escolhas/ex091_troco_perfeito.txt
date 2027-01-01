@@ -1,0 +1,22 @@
+Testar todas, mas sem repetir
+
+A tabela para as moedas 1, 3 e 4:
+
+    valor      0   1   2   3   4   5   6
+    moedas     0   1   2   1   1   2   2
+
+Cada valor testa todas as últimas moedas possíveis. É força bruta, mas barata,
+porque cada resposta menor já está pronta.
+
+    guloso        1 passada, só com moedas "boas"
+    tabela        O(valor × moedas), com qualquer moeda
+
+O infinito quer dizer "impossível". Só com moedas de 5, não há como dar 3. E a
+conta continua funcionando: 1 mais infinito ainda é infinito.
+
+Para saber quais moedas usar, e não só quantas, guarde também qual foi a última
+escolhida em cada valor. Depois, volte pela tabela, como o ratinho voltou do
+queijo.
+
+Onde se erra: começar o melhor com 0. Nenhuma opção seria menor que ele, e tudo
+daria 0.

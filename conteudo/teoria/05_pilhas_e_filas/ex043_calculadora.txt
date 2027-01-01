@@ -1,0 +1,20 @@
+Contas sem parênteses
+
+Escrever a operação no fim se chama notação polonesa reversa. A ordem das
+contas fica clara só pela posição:
+
+    (1 + 2) * 3      1 2 + 3 *
+    1 + (2 * 3)      1 2 3 * +
+
+Calculadoras da HP usam esse jeito até hoje, e o Python, por dentro, também: a
+sua conta vira instruções que põem valores em uma pilha e os combinam. Dá para
+espiar:
+
+    import dis
+    dis.dis("x + y * 2")
+
+Para a soma e a multiplicação, a ordem não importa, porque a + b é igual a
+b + a. Para a subtração e a divisão, importa.
+
+Onde se erra: testar só com soma. O defeito da ordem trocada fica escondido até
+alguém subtrair.

@@ -1,0 +1,24 @@
+Árvore de busca
+
+É a busca binária em forma de árvore. Cada nó funciona como o "meio": uma
+comparação descarta um lado inteiro.
+
+            4
+        2       6
+      1   3   5   7
+
+Com 1.000 valores em uma árvore equilibrada, são no máximo 10 andares, e a
+busca é O(log n).
+
+Qual a vantagem sobre uma lista em ordem? Inserir. Na lista, um item novo
+empurra os seguintes. Na árvore, ele só é pendurado em um galho.
+
+                     lista em ordem    árvore equilibrada
+    procurar         O(log n)          O(log n)
+    inserir          O(n)              O(log n)
+    ler em ordem     O(n)              O(n)
+
+Os bancos de dados usam parentes desta árvore, com muitos filhos por nó.
+
+Onde se erra: o or do Python para no primeiro True. Por isso a versão lenta às
+vezes parece rápida: ela só mostra o defeito quando o valor não existe.

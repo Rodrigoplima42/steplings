@@ -1,0 +1,6 @@
+Com 95, a função dá 50, 25, 10 e 5, que somam 90. Faltaram 5 centavos. Que moeda deveria ter
+saído duas vezes?
+~
+O if pergunta uma vez só. Que palavra pergunta de novo até a resposta ser não?
+~
+Troque if por while: while centavos >= moeda:

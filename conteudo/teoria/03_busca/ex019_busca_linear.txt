@@ -1,0 +1,19 @@
+A busca mais simples
+
+Olhar um por um é a busca linear, O(n). Ela não exige nada da lista: funciona
+em qualquer ordem, com qualquer tipo de item. Para listas pequenas, ou para
+procurar uma vez só, é a escolha certa.
+
+O Python tem duas prontas:
+
+    "Bia" in nomes           # True ou False
+    nomes.index("Bia")       # a posição, ou ValueError
+
+Devolver -1 para "não achei" é um costume antigo, que vem de outras linguagens.
+O find dos textos faz isso:
+
+    "banana".find("x")       # -1
+
+Onde se erra: em Python, o -1 também é uma posição, a última. Usar a resposta
+sem conferir, como em nomes[posicao(...)], pega o último nome em vez de avisar
+que não achou.

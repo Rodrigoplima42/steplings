@@ -1,0 +1,22 @@
+O que você construiu
+
+Este GPS usa quase o curso inteiro: dicionários, conjuntos, filas de
+prioridade, grafos, programação dinâmica. E nenhuma função dele tem mais de
+umas 15 linhas.
+
+Quando aparecer um problema novo, estas perguntas ajudam:
+
+    Está em ordem? Vale a pena ordenar?     busca binária, duas pontas
+    Pergunto a mesma coisa muitas vezes?    dicionário, conjunto
+    Preciso do menor ou do maior sempre?    heap
+    Há coisas ligadas entre si?             grafo
+    Repito a mesma conta?                   guardar em uma tabela
+
+E, antes de tudo: funciona com a solução mais simples? Muitas vezes o simples
+já é rápido o bastante. Meça primeiro, e melhore só o que for lento.
+
+Para continuar: ponha a sua cidade no mapa, faça uma versão que evita ruas com
+ladeira ou mostre as três melhores rotas em vez de uma.
+
+Onde se erra: tentar escrever tudo de uma vez. As peças foram testadas uma a
+uma. Se o conjunto falha, você sabe que o defeito está na ligação entre elas.

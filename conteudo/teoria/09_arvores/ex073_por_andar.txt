@@ -1,0 +1,19 @@
+Em largura e em profundidade
+
+Os três passeios do exercício anterior vão fundo em um galho antes de olhar o
+próximo. Este é o contrário: olha todos os vizinhos antes de descer.
+
+    em profundidade     usa uma pilha (ou a recursão)
+    em largura          usa uma fila
+
+Por que a fila dá certo? Quando os filhos de um andar entram, todos os nós do
+andar atual já estão na frente deles. Então o andar de baixo só começa quando o
+de cima termina.
+
+Procurar o nó mais perto da raiz pede o passeio em largura: o primeiro que
+aparecer é o mais próximo.
+
+A mesma dupla volta nos grafos, com o ratinho no labirinto.
+
+Onde se erra: pôr None na fila. Quando ele for atendido, no.valor dá erro. Ou
+se confere antes de pôr, como aqui, ou logo depois de tirar.

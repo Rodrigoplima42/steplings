@@ -1,0 +1,6 @@
+Se o lado esquerdo tem 1 andar e o direito tem 2, quantos andares a árvore tem, contando a
+raiz?
+~
+O max(a, b) devolve o maior dos dois. Chame a função para cada lado.
+~
+A linha certa é: return 1 + max(altura(no.esquerda), altura(no.direita))

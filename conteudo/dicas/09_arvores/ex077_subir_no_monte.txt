@@ -1,0 +1,6 @@
+Desenhe a lista como árvore: a posição 0 no alto, a 1 e a 2 embaixo dela, a 3 e a 4
+embaixo da 1. Quem é o pai da posição 4?
+~
+Pela conta do enunciado, o pai da 4 é (4 - 1) // 2, que dá 1. A função diz que é a 3.
+~
+A linha certa é: pai = (i - 1) // 2

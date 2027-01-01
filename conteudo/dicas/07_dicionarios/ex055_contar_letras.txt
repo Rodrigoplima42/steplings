@@ -1,0 +1,5 @@
+O erro é KeyError: 'b'. A função procurou a conta do "b" antes de ela existir.
+~
+Só o lado direito do = precisa mudar: em vez de contas[letra], use o get com 0.
+~
+A linha certa é: contas[letra] = contas.get(letra, 0) + 1

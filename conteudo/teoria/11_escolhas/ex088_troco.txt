@@ -1,0 +1,20 @@
+Algoritmos gulosos
+
+Um algoritmo guloso faz a escolha que parece melhor agora e nunca volta atrás. É
+o contrário do ratinho que testava caminhos e desfazia.
+
+    a favor      simples e rápido
+    contra       nem sempre dá a melhor resposta
+
+Com as moedas brasileiras, ele sempre acerta. É o que um caixa de padaria faz
+sem pensar.
+
+Mas isso depende das moedas. Se existissem moedas de 1, 3 e 4, o troco de 6
+sairia 4 + 1 + 1, com três moedas, quando 3 + 3 usa duas.
+
+Por isso, com um guloso, é preciso ter um motivo para acreditar que ele dá
+certo, e não só alguns testes que passaram. Mais adiante há um jeito que
+funciona com quaisquer moedas.
+
+Onde se erra: esquecer que a ordem das moedas faz parte do algoritmo. Da menor
+para a maior, ele daria tudo em moedas de 5.

@@ -1,0 +1,19 @@
+Uma chamada ou duas?
+
+Cada chamada divide n por 2. Se a função faz uma chamada só, são log n
+chamadas. Se faz duas, cada uma faz mais duas:
+
+    uma por vez       8 -> 4 -> 2 -> 1 -> 0
+    duas por vez      1, 2, 4, 8, 16...
+
+No segundo caso, o total volta a ser O(n), e todo o ganho de dividir ao meio se
+perde. Com n igual a 1.000, são 11 chamadas contra mais de mil.
+
+Se n é ímpar, sobra um: 3 elevado a 7 é o quadrado de 3 elevado a 3, vezes 3
+mais uma vez. É o que faz o if do fim.
+
+O operador ** do Python usa a mesma ideia. A criptografia depende dela, com
+expoentes de centenas de dígitos.
+
+Onde se erra: achar que repetir a chamada é só uma questão de estilo. Em uma
+função recursiva, repetir uma linha pode multiplicar o trabalho por mil.

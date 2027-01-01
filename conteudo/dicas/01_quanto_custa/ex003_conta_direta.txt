@@ -1,0 +1,6 @@
+Com 6, a conta é 6 * 7 dividido por 2. Com 10, é 10 * 11 dividido por 2. E com n?
+~
+O segundo número é sempre o primeiro mais 1. Use // para dividir, e o resultado continua
+inteiro.
+~
+A função fica com uma linha só: return n * (n + 1) // 2

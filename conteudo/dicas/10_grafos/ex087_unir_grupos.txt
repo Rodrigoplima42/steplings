@@ -1,0 +1,7 @@
+A pessoa 0 tem o chefe 1. Quando ela encontra a 2, só ela muda de grupo. O 1 ficou sozinho,
+mas eles eram amigos.
+~
+Se o chefe do grupo passar a apontar para o outro chefe, todos os que apontam para ele vão
+junto.
+~
+A linha certa é: chefe[chefe_a] = chefe_b

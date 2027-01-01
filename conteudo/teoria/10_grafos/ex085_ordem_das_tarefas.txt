@@ -1,0 +1,19 @@
+Ordenação topológica
+
+O nome assusta, mas a ideia é a de uma lista de afazeres com dependências:
+
+    as matérias da faculdade e os pré-requisitos
+    os pacotes que um programa precisa instalar antes de outro
+    as células de uma planilha que dependem de outras células
+
+Pode haver mais de uma ordem certa. Tanto faz untar antes ou depois de misturar.
+
+E se duas tarefas esperam uma pela outra? Nenhuma chega a zero, e as duas ficam
+de fora. Por isso a função compara os tamanhos no fim: se faltou alguém, há um
+círculo, e o plano é impossível. É o que a planilha chama de "referência
+circular".
+
+O custo é O(tarefas + dependências).
+
+Onde se erra: liberar a tarefa na primeira dependência que termina. O bolo iria
+para o forno sem a forma estar untada.

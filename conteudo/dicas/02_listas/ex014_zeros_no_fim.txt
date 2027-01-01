@@ -1,0 +1,6 @@
+Aperte v e veja a seta escreve. Todos os números vão parar no mesmo lugar, um tirando o
+outro.
+~
+Depois de guardar um número, o próximo precisa ir para a casa seguinte.
+~
+A linha que falta: escreve += 1

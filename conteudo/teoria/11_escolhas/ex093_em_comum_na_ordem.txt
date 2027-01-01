@@ -1,0 +1,22 @@
+Tabelas de duas dimensões
+
+Quando a resposta depende de duas coisas, a tabela tem linhas e colunas. Cada
+casa responde a uma pergunta menor: "quanto os i primeiros de a têm em comum
+com os j primeiros de b?".
+
+            r  a  t  o
+         0  0  0  0  0
+    g    0  0  0  0  0
+    a    0  0  1  1  1
+    t    0  0  1  2  2
+    o    0  0  1  2  3
+
+A resposta fica no canto de baixo. A linha e a coluna de zeros são os textos
+vazios, e evitam casos especiais.
+
+O git diff usa essa ideia com linhas no lugar de letras: o que está na
+sequência em comum não mudou, e o resto foi apagado ou acrescentado. Os
+biólogos fazem o mesmo para comparar DNA.
+
+Onde se erra: a tabela tem uma linha e uma coluna a mais que os textos. Por
+isso a letra da casa i está na posição i - 1.

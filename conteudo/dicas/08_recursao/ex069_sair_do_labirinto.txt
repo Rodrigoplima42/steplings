@@ -1,0 +1,6 @@
+Aperte v. O ratinho desce, dá em um beco e volta. Os lugares do beco continuam anotados no
+caminho.
+~
+O lugar foi o último a ser anotado, com append. Que método tira o último?
+~
+A linha que falta, antes do return False: caminho.pop()

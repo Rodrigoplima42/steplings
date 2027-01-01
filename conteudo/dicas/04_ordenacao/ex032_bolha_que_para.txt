@@ -1,0 +1,7 @@
+Você confere uma fila de pessoas por altura, de ponta a ponta, e não acha ninguém fora do
+lugar. Precisa conferir de novo?
+~
+Depois do laço de dentro, trocou continua False se nada mudou. "Se não trocou" se escreve
+if not trocou.
+~
+Duas linhas, com o if alinhado ao for i: if not trocou: e, dentro, return lista

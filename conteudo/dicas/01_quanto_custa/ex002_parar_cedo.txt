@@ -1,0 +1,5 @@
+Você procura a chave de casa em cinco gavetas e a acha na primeira. Abre as outras quatro?
+~
+O return encerra a função na hora, mesmo no meio de um laço.
+~
+No lugar de achou = True, escreva: return True

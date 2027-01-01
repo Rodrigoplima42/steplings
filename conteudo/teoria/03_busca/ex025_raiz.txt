@@ -1,0 +1,20 @@
+Busca binária na resposta
+
+A busca binária não precisa de uma lista. Precisa de uma pergunta de "sim ou
+não" que mude uma vez só:
+
+    5 × 5 cabe em 30?    sim
+    6 × 6 cabe em 30?    não
+    7 × 7 cabe em 30?    não
+
+Se todos os "sim" vêm antes de todos os "não", dá para achar a fronteira
+cortando ao meio.
+
+Para n igual a um trilhão, são 40 cortes. Testar 1, 2, 3... levaria um milhão
+de tentativas.
+
+No dia a dia, o Python tem math.isqrt(30), que devolve 5.
+
+Onde se erra: usar int(n ** 0.5) com números enormes. A conta passa por um
+número com vírgula, que não guarda todos os dígitos, e o resultado pode sair
+com 1 de diferença.

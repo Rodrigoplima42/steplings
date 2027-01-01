@@ -1,0 +1,19 @@
+Inverter duas vezes
+
+Uma pilha inverte a ordem. Duas invertem duas vezes, ou seja, deixam como
+estava:
+
+    chegam       Ana  Rui  Bia
+    entrada      Bia no topo
+    saída        Ana no topo
+
+Virar a pilha toda parece caro, mas cada pessoa é virada uma vez só na vida.
+Na média, atender continua sendo O(1). É o custo amortizado de novo, o mesmo da
+janela elástica.
+
+Na prática, você vai usar o deque. O valor deste exercício está em ver que uma
+estrutura pode ser construída com outra. É também uma pergunta clássica em
+entrevistas de emprego.
+
+Onde se erra: devolver os que sobraram para a entrada depois de atender. Fica
+certo, mas todos são virados de novo a cada vez, e o custo volta a ser O(n).

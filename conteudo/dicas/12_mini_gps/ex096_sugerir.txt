@@ -1,0 +1,7 @@
+Depois de "Praia" e "Praça" vem "Rio", que não começa com "Pra". O laço deveria ter parado
+ali.
+~
+Um texto sabe dizer se começa com outro: "Praia".startswith("Pra") é True. Junte essa
+condição com and.
+~
+A linha certa é: while i < len(lugares) and lugares[i].startswith(comeco):

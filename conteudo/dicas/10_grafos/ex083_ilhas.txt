@@ -1,0 +1,6 @@
+Uma ilha com duas casas dá 2, em vez de 1. Quando a função conta a primeira casa, o que
+deveria acontecer com a segunda?
+~
+A própria função visitar já sabe marcar um lugar e parar na água. Chame-a para cada vizinho.
+~
+No lugar do pass: visitar(mapa, (l, c), visitados)

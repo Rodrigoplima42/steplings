@@ -1,0 +1,17 @@
+Achar a fronteira
+
+Pense na lista como duas partes: os que vêm antes do procurado e o resto. O
+que se busca é a fronteira entre elas:
+
+    1  2  2  |  4  4  4  9
+    antes       a partir do 4
+
+Visto assim, a busca binária serve para muito mais do que achar um valor: ela
+acha o ponto em que um "não" vira "sim". A primeira nota acima da média, o
+primeiro dia do ano com lucro, a primeira versão com defeito.
+
+Andar para a esquerda, um por um, depois de achar também dá a resposta certa.
+Mas, se todos os 1.000 itens forem iguais, seriam 500 passos no lugar de 10.
+
+Onde se erra: esquecer de guardar a posição antes de continuar. Se não houver
+outro à esquerda, a resposta era aquela.

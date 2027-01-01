@@ -1,0 +1,5 @@
+Entram azul, verde e rosa. O rosa sai. Qual ficou por cima?
+~
+Em uma lista, a posição -1 é a última.
+~
+A linha certa é: return self.itens[-1]

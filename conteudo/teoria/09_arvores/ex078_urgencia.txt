@@ -1,0 +1,24 @@
+Fila de prioridade
+
+Na fila comum, manda a ordem de chegada. Na fila de prioridade, manda a
+importância. O Python tem o módulo heapq, que trata uma lista comum como heap:
+
+    import heapq
+
+    tarefas = []
+    heapq.heappush(tarefas, (2, "lavar louça"))
+    heapq.heappush(tarefas, (1, "apagar o fogo"))
+    heapq.heappop(tarefas)       # (1, "apagar o fogo")
+
+As tuplas são comparadas pelo primeiro valor. No empate, pelo segundo. Se o
+segundo não puder ser comparado, dá erro. Por isso é comum pôr no meio um
+número de ordem de chegada.
+
+Só existe a versão do menor. Para tirar sempre o maior, guarde o número com o
+sinal trocado.
+
+Para "os 10 maiores de um milhão", há o heapq.nlargest, que não precisa
+ordenar tudo.
+
+Onde se erra: mexer na lista com append ou remove depois do heapify. O heap se
+desarruma sem avisar, e o heappop passa a devolver o item errado.

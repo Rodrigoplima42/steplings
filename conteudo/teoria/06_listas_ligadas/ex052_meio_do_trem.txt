@@ -1,0 +1,17 @@
+Duas velocidades
+
+Se uma pessoa anda com o dobro da velocidade da outra, quando ela termina o
+caminho, a outra está na metade. É só isso.
+
+O jeito mais direto seria contar os nós e depois andar até a metade. Dá certo,
+e o custo também é O(n). A vantagem de duas velocidades é passar uma vez só, o
+que importa quando os dados chegam aos poucos, como em uma transmissão.
+
+Outra variação: para achar o terceiro a partir do fim, um ponteiro sai três nós
+na frente e os dois andam juntos. Quando o da frente acaba, o de trás está no
+lugar certo.
+
+O próximo exercício usa a mesma dupla para algo mais surpreendente.
+
+Onde se erra: andar dois sem conferir se o primeiro deles existe. Com um número
+par de nós, a lebre cai fora da lista.

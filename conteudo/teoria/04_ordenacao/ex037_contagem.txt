@@ -1,0 +1,19 @@
+Ordenação por contagem
+
+Os algoritmos que comparam itens não passam de O(n log n). Este escapa dessa
+regra porque não compara: a própria nota diz em que gaveta ela vai.
+
+O custo é O(n + k), em que k é a quantidade de valores possíveis. Com notas de
+0 a 10, k é 11 e quase não pesa.
+
+É ótimo para idades, notas, letras e meses. Para salários ou telefones, não:
+seriam milhões de gavetas, quase todas vazias.
+
+Os Correios fazem parecido com o CEP: separam por região sem comparar carta com
+carta.
+
+O _ no for é só um nome de variável. Quem programa em Python o usa para dizer
+"não vou precisar deste valor".
+
+Onde se erra: esquecer que range(11) vai de 0 a 10. Com range(10), as notas 10
+sumiriam.

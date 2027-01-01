@@ -1,0 +1,23 @@
+Nós e ligações
+
+Em uma lista comum, os itens ficam lado a lado na memória. Em uma lista ligada,
+cada um pode estar em qualquer lugar, e o que os une são as ligações:
+
+    [5 | •]--> [8 | •]--> [2 | None]
+
+Isso muda os custos:
+
+                         lista comum    lista ligada
+    ir à posição 500     O(1)           O(n)
+    pôr no começo        O(n)           O(1)
+    tirar do meio        O(n)           O(1), se já está lá
+
+Em Python quase ninguém as usa no dia a dia, porque a lista e o deque bastam.
+Mas elas estão por baixo de muita coisa, e a ideia de "um nó que aponta para
+outro" é a base das árvores e dos grafos.
+
+A variável no não é uma cópia do nó. Ela é uma seta que aponta para ele, e
+mudá-la não estraga a lista.
+
+Onde se erra: usar no.proximo quando no já é None. O erro é "'NoneType' object
+has no attribute".

@@ -1,0 +1,6 @@
+Com 472, a função soma 2 + 2 = 4. Quem ficou de fora foi o 47.
+~
+O % 10 pega o último dígito, e o // 10 joga esse dígito fora. Qual dos dois a chamada
+precisa receber?
+~
+A linha certa é: return n % 10 + soma_digitos(n // 10)

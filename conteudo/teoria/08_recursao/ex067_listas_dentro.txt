@@ -1,0 +1,20 @@
+Problemas com a forma de uma boneca russa
+
+Aqui a recursão brilha. Com laços, você precisaria saber quantos níveis
+existem: um for para cada. Com recursão, a função acompanha a forma dos dados,
+seja qual for a profundidade.
+
+O computador está cheio de coisas assim:
+
+    uma pasta tem arquivos e outras pastas
+    um comentário tem respostas, que têm respostas
+    uma página HTML tem elementos dentro de elementos
+
+Para calcular o tamanho de uma pasta, a receita é a mesma: some os arquivos e,
+para cada pasta de dentro, chame a função.
+
+E o caso base, onde está? Escondido: uma lista sem listas dentro não chama
+ninguém, e uma vazia nem entra no laço.
+
+Onde se erra: chamar a função e esquecer de usar o que ela devolve. Escrever só
+soma_tudo(item) calcula a soma e a joga fora.

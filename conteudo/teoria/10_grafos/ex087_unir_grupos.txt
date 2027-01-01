@@ -1,0 +1,23 @@
+União e busca
+
+Esta estrutura responde muito rápido a uma pergunta: "estes dois estão no mesmo
+grupo?". Basta ver se têm o mesmo chefe.
+
+    chefe = [1, 3, 3, 3]
+
+    0 -> 1 -> 3        o chefe de 0 é o 3
+    2 -> 3             o de 2 também: mesmo grupo
+
+A busca em largura também responde, mas precisa percorrer o grafo de novo a
+cada ligação nova. Aqui, juntar é mudar um número.
+
+Do jeito que está, as setas podem formar uma fila comprida. Dois ajustes
+resolvem: pendurar sempre o grupo menor no maior e, ao procurar o chefe,
+apontar todos do caminho direto para ele. Com isso, o custo fica quase
+constante.
+
+Serve para ligar cidades com o mínimo de cabos: ordene os cabos por preço e use
+só os que unem dois grupos diferentes. É o algoritmo de Kruskal.
+
+Onde se erra: comparar chefe[a] com chefe[b]. Eles podem ser só intermediários,
+e não o chefe final.

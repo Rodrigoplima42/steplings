@@ -1,0 +1,5 @@
+Quem nunca entra na fila nunca é visitado. Quem está ficando de fora?
+~
+É o mesmo par de linhas de cima, trocando esquerda por direita.
+~
+As linhas que faltam: if no.direita is not None: e, dentro, fila.append(no.direita)

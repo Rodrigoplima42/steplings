@@ -1,0 +1,24 @@
+Um projeto em seis partes
+
+Cada exercício daqui em diante é uma peça do GPS, e cada peça usa algo que você
+já viu:
+
+    1. ler o mapa               grafos, dicionários
+    2. sugerir lugares          busca binária
+    3. corrigir a digitação     distância de edição
+    4. achar o caminho          Dijkstra
+    5. desviar de ruas          grafos
+    6. juntar tudo
+
+Programas grandes se fazem assim: peças pequenas, que podem ser testadas
+sozinhas.
+
+O dicionário de dicionários responde na hora a "quanto tempo da Casa à Praça?":
+
+    ruas["Casa"]["Praça"]
+
+Separar os dados do código também é importante. O mapa é um texto: para usar
+outra cidade, basta trocar o texto.
+
+Onde se erra: esquecer o int. O "4" lido do texto não é um número, e somar os
+tempos juntaria "4" com "2" em "42".

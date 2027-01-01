@@ -1,0 +1,6 @@
+A reunião das 8h às 18h começa primeiro, e ocupa a sala o dia todo. Vale a pena
+escolhê-la?
+~
+Em cada tupla, a posição 0 é o início, e a 1 é o fim.
+~
+A linha certa é: em_ordem = sorted(reunioes, key=lambda r: r[1])

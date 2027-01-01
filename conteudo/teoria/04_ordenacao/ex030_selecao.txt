@@ -1,0 +1,18 @@
+Ordenação por seleção
+
+A cada volta, o começo da lista fica pronto e nunca mais muda. O resto ainda
+está bagunçado:
+
+    1  2 | 9  5         prontos | por fazer
+
+Quantas comparações? Com 4 itens: 3 + 2 + 1. Com n, é a conta dos apertos de
+mão do primeiro exercício, metade de n²: O(n²).
+
+E ela não tem dia bom: mesmo com a lista já em ordem, procura o menor até o fim
+em todas as voltas.
+
+A vantagem é fazer poucas trocas, no máximo uma por volta. Serve quando mudar
+um item de lugar é caro, como mover móveis.
+
+Onde se erra: trocar dentro do laço de j, a cada menor que aparece. A lista
+até sai em ordem, mas com muito mais trocas do que o necessário.

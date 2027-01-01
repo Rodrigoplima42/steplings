@@ -1,0 +1,6 @@
+Em [5, 2, 9, 1], o menor é o 1, na posição 3. Ele vai para a posição 0, e o 5, que estava
+lá, vai para a 3.
+~
+Você já fez essa troca no exercício "Trocar dois de lugar": tudo em uma linha.
+~
+A linha que falta: lista[i], lista[menor] = lista[menor], lista[i]

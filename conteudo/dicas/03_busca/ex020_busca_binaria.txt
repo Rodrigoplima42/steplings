@@ -1,0 +1,7 @@
+Na animação, veja o último passo antes do return -1. Onde estão inicio e fim?
+~
+Quando inicio e fim são iguais, ainda sobra um item, e ninguém olhou para ele.
+~
+O laço precisa continuar enquanto houver pelo menos um item entre inicio e fim.
+~
+A linha certa é: while inicio <= fim:

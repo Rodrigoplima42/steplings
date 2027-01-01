@@ -1,0 +1,17 @@
+Podar os galhos
+
+Preencher 12 casas vazias com 4 números, sem pensar, daria mais de 16 milhões
+de tentativas. O cabe corta quase todas antes de começar: se o número não serve
+aqui, nenhuma das continuações serve. Isso se chama poda.
+
+Quanto antes a função percebe que um caminho é ruim, menos ela trabalha. É a
+diferença entre um programa que responde na hora e um que nunca termina.
+
+O sudoku de verdade, 9 × 9, usa o mesmo código. Basta trocar 4 por 9 e 2 por 3.
+Os muito difíceis podem levar segundos em Python.
+
+O mesmo esquema monta horários de escola, resolve quebra-cabeças e põe 8
+rainhas em um tabuleiro sem que se ataquem.
+
+Onde se erra: não pôr a casa de volta em 0 depois de uma tentativa que falhou. O
+número errado fica lá e atrapalha todas as próximas.

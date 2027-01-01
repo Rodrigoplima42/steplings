@@ -1,0 +1,5 @@
+Se os iguais começam na posição 1 e terminam antes da posição 4, quantos são?
+~
+É o fim menos o começo. O fim vem do bisect_right, e o começo, do bisect_left.
+~
+A linha certa é: return bisect_right(idades, idade) - bisect_left(idades, idade)

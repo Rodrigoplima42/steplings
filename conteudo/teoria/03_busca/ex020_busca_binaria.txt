@@ -1,0 +1,26 @@
+Jogar metade fora
+
+Procurar uma palavra no dicionário página por página demora. Você abre no
+meio, vê se passou, e esquece uma das metades. Isso é a busca binária.
+
+Cada olhada corta a lista ao meio. Com 16 itens, sobram 8, 4, 2 e 1. Dobrar o
+tamanho da lista custa só uma olhada a mais:
+
+    itens            olhadas, no pior caso
+    1.000            10
+    1.000.000        20
+    1.000.000.000    30
+
+Esse jeito de crescer se chama O(log n).
+
+Ela só funciona se a lista está em ordem. Em uma lista bagunçada, o item do
+meio não diz nada sobre os lados.
+
+Para não errar as bordas, decida o que inicio e fim querem dizer e siga isso
+até o fim. Em um trecho que inclui as duas pontas, a quantidade de itens é:
+
+    quantos = fim - inicio + 1
+
+Onde se erra: esquecer o + 1 ou o - 1 ao mudar as pontas. Se o item do meio
+continua no trecho depois de olhado, o trecho pode nunca diminuir, e o laço
+não termina.

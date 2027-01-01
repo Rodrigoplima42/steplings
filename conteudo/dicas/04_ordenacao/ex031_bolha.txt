@@ -1,0 +1,5 @@
+Aperte v. Com 5 e 1 lado a lado, eles deveriam trocar. Com 1 e 4, não. O que a função faz?
+~
+Dois vizinhos estão fora de ordem quando o da esquerda é o maior.
+~
+A linha certa é: if lista[i] > lista[i + 1]:

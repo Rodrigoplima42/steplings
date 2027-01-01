@@ -1,0 +1,6 @@
+Com 8 na raiz, 3 à esquerda e 9 à direita, a função responde 8, 3, 9. Onde o 8 deveria
+estar?
+~
+São três listas somadas. Só a ordem delas precisa mudar.
+~
+A linha certa é: return em_ordem(no.esquerda) + [no.valor] + em_ordem(no.direita)

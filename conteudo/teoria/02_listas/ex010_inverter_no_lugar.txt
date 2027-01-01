@@ -1,0 +1,18 @@
+Dois ponteiros
+
+"Ponteiro", aqui, é só uma variável que guarda uma posição. Com dois deles, um
+em cada ponta, muitos problemas se resolvem em uma passada:
+
+    esquerda = 0
+    direita = len(lista) - 1
+    while esquerda < direita:
+        # olha as duas pontas e decide qual anda
+
+Cada volta aproxima os dois, então são no máximo n voltas: O(n). E não é
+preciso criar outra lista, o que se chama fazer "no lugar".
+
+O próximo exercício usa a mesma ideia para comparar, e o seguinte, para
+procurar.
+
+Onde se erra: trocar < por <= quase nunca atrapalha ao inverter, mas em outros
+problemas faz o item do meio ser usado duas vezes.

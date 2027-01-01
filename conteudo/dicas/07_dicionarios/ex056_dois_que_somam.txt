@@ -1,0 +1,6 @@
+Com [8, 3, 11, 4] e o alvo 7: ao chegar no 4, faltam 3. O 3 já passou, na posição 1. Quem
+deveria ter anotado isso?
+~
+A chave é o número, e o valor é a posição: onde[chave] = valor.
+~
+A linha que falta: onde[numeros[i]] = i

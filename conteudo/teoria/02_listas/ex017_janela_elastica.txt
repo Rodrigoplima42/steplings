@@ -1,0 +1,19 @@
+Um laço dentro do outro que ainda é O(n)
+
+Há um while dentro do for, mas o custo não é O(n²). Conte pelas letras: cada
+uma entra na janela uma vez e sai no máximo uma vez. São 2n movimentos ao
+todo, não importa como se dividam entre as voltas.
+
+Esse jeito de contar, pelo total e não por volta, se chama custo amortizado. É
+o mesmo motivo de o append ser considerado O(1): de vez em quando a lista
+precisa mudar para um espaço maior e copia tudo, mas isso é raro, e na média
+sai barato.
+
+A janela elástica resolve perguntas do tipo "qual o maior (ou o menor) trecho
+que obedece a uma regra?":
+
+    o menor trecho com soma de pelo menos 100
+    o maior trecho com no máximo 2 letras diferentes
+
+Onde se erra: esquecer de tirar do conjunto o que saiu da janela. Ele precisa
+ter sempre exatamente as letras de dentro.

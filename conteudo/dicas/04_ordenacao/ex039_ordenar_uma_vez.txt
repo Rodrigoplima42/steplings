@@ -1,0 +1,8 @@
+Com 200 jogadores, a função ordena 200 vezes a mesma lista. O que precisa mesmo se repetir
+para cada jogador?
+~
+São três linhas que preparam o dicionário lugar: o sorted e o for i com o que está dentro
+dele. Elas podem vir antes do for p.
+~
+Antes do for p, com 4 espaços de recuo, ficam em_ordem = sorted(...) e o for i. Dentro do
+for p, sobra só: resposta.append(lugar[p])

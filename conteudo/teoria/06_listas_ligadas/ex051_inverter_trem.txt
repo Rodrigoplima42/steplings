@@ -1,0 +1,23 @@
+Três setas de cada vez
+
+Inverter uma lista ligada precisa de três variáveis:
+
+    anterior     a parte que já foi virada
+    atual        o nó da vez
+    seguinte     o resto, para não perdê-lo
+
+Um passo de cada vez:
+
+    None    1 -> 2 -> 3
+    None <- 1    2 -> 3
+    None <- 1 <- 2    3
+    None <- 1 <- 2 <- 3
+
+No fim, o anterior está no último nó, que é o novo começo. A lista é virada em
+uma passada, sem criar nenhum nó novo.
+
+É uma das perguntas mais comuns em entrevistas, porque não dá para decorar:
+quem não desenha se perde. Desenhe em um papel sempre que mexer com ligações.
+
+Onde se erra: devolver primeiro no fim. Depois da virada, ele é o último, e a
+lista parece ter um item só.

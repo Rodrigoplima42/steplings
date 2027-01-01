@@ -1,0 +1,24 @@
+Filas
+
+Na fila, o primeiro a entrar é o primeiro a sair. É o contrário da pilha. Ela
+aparece sempre que a ordem de chegada precisa ser respeitada: a impressora, as
+mensagens, os pedidos de um restaurante.
+
+    from collections import deque
+
+    pedidos = deque()
+    pedidos.append("pizza")
+    pedidos.append("suco")
+    pedidos.popleft()          # "pizza"
+
+O nome deque vem de "fila de duas pontas". As quatro operações das pontas são
+O(1):
+
+    append    appendleft
+    pop       popleft
+
+O preço é o meio: ir à posição 500 de um deque é lento, e fatias não
+funcionam. Se você precisa das posições, a lista é melhor.
+
+Onde se erra: usar pop() em vez de popleft(). O programa funciona, mas atende
+primeiro quem chegou por último.

@@ -1,0 +1,20 @@
+Qual ordenação usar?
+
+Na prática, use sorted ou .sort(). Eles foram feitos por especialistas, em C,
+e são O(n log n). Os outros valem pelo que ensinam:
+
+    seleção       O(n²)          poucas trocas
+    bolha         O(n²)          fácil de explicar
+    inserção      O(n²)          ótima se já está quase em ordem
+    merge sort    O(n log n)     nunca tem dia ruim
+    quicksort     O(n log n)     rápido, mas pode dar azar
+    contagem      O(n + k)       poucos valores possíveis
+
+O sort do Python se chama Timsort e mistura duas delas: inserção nos pedaços
+pequenos e intercalação para juntá-los.
+
+O que costuma deixar um programa lento não é a escolha da ordenação, e sim
+ordenar sem precisar, ou muitas vezes a mesma coisa.
+
+Onde se erra: ordenar tudo só para pegar o maior. Para isso, o max faz uma
+passada só.

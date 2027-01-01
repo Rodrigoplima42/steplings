@@ -1,0 +1,7 @@
+A Ana tinha 5 e agora tem 10. Na gaveta dela ficam dois pares: ("ana", 5) e ("ana", 10).
+Qual dos dois o ler encontra primeiro?
+~
+O par antigo está em gaveta[i]. Ponha o novo no lugar dele. Depois saia da função, para não
+chegar ao append.
+~
+No lugar do pass, duas linhas: gaveta[i] = (chave, valor) e return

@@ -1,0 +1,18 @@
+Duas passadas não são O(n²)
+
+Na primeira passada, ainda não dá para saber se uma letra vai se repetir mais
+adiante. Então é melhor contar tudo antes e decidir depois.
+
+Passar duas vezes custa 2n, e isso é O(n). Muita gente se esforça para fazer
+tudo em uma passada só e termina com um código difícil de ler, sem ganhar quase
+nada. Duas passadas simples costumam ser a melhor escolha.
+
+    1ª    a: 3   b: 1   c: 1   t: 1   e: 1
+    2ª    a? não.  b? sim!
+
+Desde o Python 3.7, os dicionários lembram a ordem em que as chaves chegaram.
+Então também daria para percorrer o próprio contas na segunda passada, o que é
+mais curto quando há poucas letras diferentes.
+
+Onde se erra: usar texto.count(letra) dentro do laço. O código fica menor, mas
+o count percorre o texto inteiro a cada letra.

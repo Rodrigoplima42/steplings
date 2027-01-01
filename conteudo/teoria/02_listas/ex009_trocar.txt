@@ -1,0 +1,22 @@
+A troca simultânea
+
+Em muitas linguagens, a troca precisa de uma variável a mais:
+
+    guardado = x
+    x = y
+    y = guardado
+
+O Python calcula primeiro tudo o que está à direita do = e só depois guarda.
+Por isso isto funciona:
+
+    x, y = y, x
+
+Serve para mais de dois, e também para outras contas:
+
+    a, b, c = c, a, b
+    a, b = b, a + b
+
+Na última linha, o a + b usa o a antigo.
+
+Onde se erra: escrever as trocas em linhas separadas. Na segunda linha, o
+primeiro valor já é outro.

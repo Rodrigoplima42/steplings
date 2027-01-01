@@ -1,0 +1,20 @@
+O melhor e o pior caso
+
+O mesmo programa pode ser rápido ou lento, dependendo do que recebe. Ao
+procurar um nome em uma lista de 1.000:
+
+    está no começo      1 olhada         o melhor caso
+    está no fim         1.000 olhadas    o pior caso
+    não está            1.000 olhadas    também o pior
+
+Quem estuda algoritmos olha mais para o pior caso, porque é uma garantia:
+nunca vai ser mais lento que aquilo. Por isso se diz que essa procura é O(n).
+
+Parar cedo não melhora o pior caso, mas é de graça, e na prática ajuda muito.
+
+O any do Python já para sozinho no primeiro que serve:
+
+    any(idade >= 18 for idade in [12, 30, 15])    # nem olha o 15
+
+Onde se erra: devolver False dentro do laço, no primeiro que não serve. Para
+dizer que não há nenhum, é preciso ter olhado todos.

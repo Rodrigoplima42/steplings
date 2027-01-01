@@ -1,0 +1,7 @@
+Sem o key, o min devolve o primeiro em ordem alfabética. Queremos o de menor distância até o
+que foi digitado.
+~
+O key recebe uma função que diz o que comparar. Uma lambda serve: lambda lugar: ... Dentro
+dela, chame distancia.
+~
+A linha certa é: return min(lugares, key=lambda lugar: distancia(lugar, digitado))

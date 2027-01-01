@@ -1,0 +1,5 @@
+Para achar a maior de 500 notas, o max olha as 500. Quantas vezes ele faz isso aqui?
+~
+Tudo o que dá sempre o mesmo resultado pode sair do laço e ficar antes dele.
+~
+Mova a linha maior = max(notas) para cima do for, com o recuo igual ao dele.

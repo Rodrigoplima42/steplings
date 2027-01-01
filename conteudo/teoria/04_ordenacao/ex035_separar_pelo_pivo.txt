@@ -1,0 +1,17 @@
+Particionar
+
+É o mesmo desenho do exercício dos zeros: um lê, o outro marca onde escrever.
+O que está antes da fronteira é menor que o pivô. Entre a fronteira e o i,
+estão os maiores ou iguais:
+
+    3  1 | 9  8 | 5
+    menores  maiores  por olhar
+
+Uma passada, O(n), e a lista fica dividida em duas partes. Nenhuma das duas
+está em ordem, mas ninguém precisa mais atravessar a fronteira. Então cada
+lado pode ser resolvido sozinho.
+
+Essa é a preparação para o quicksort, o próximo exercício.
+
+Onde se erra: olhar o que sobrou à direita e estranhar que saiu da ordem em que
+estava. A separação só promete quem fica de cada lado, e não em que ordem.

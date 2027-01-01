@@ -1,0 +1,22 @@
+Um grafo disfarçado
+
+Um mapa em quadradinhos é um grafo: cada casa é um ponto, e os vizinhos são as
+casas ao lado. Não é preciso montar um dicionário, porque dá para calcular os
+vizinhos na hora:
+
+    cima       (linha - 1, coluna)
+    direita    (linha, coluna + 1)
+    baixo      (linha + 1, coluna)
+    esquerda   (linha, coluna - 1)
+
+Espalhar-se a partir de um ponto se chama flood fill, "encher como água". É o
+balde de tinta dos programas de desenho, e é o que abre várias casas de uma vez
+no campo minado.
+
+Contar ilhas é contar os componentes do exercício da fofoca.
+
+Aqui a água em volta serve de parede. Sem ela, seria preciso conferir se a casa
+não saiu do mapa.
+
+Onde se erra: em mapas grandes, a recursão pode ir fundo demais e dar
+RecursionError. Aí se troca a recursão por uma pilha, com o mesmo resultado.

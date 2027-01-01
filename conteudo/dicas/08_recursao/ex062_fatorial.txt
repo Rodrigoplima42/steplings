@@ -1,0 +1,5 @@
+A função calcula o fatorial de 4, 3, 2, 1, 0, -1, -2... Onde ela deveria ter parado?
+~
+O caso mais simples precisa vir antes da linha que chama a função de novo.
+~
+Duas linhas no começo: if n == 0: e, dentro, return 1

@@ -1,0 +1,20 @@
+Intercalar
+
+Juntar duas listas em ordem se chama intercalar. Cada comparação manda um item
+para o resultado, então o custo é o total de itens: O(n).
+
+É bem melhor do que juntar tudo e ordenar de novo, porque aproveita a ordem
+que já existia.
+
+Com duas pilhas de provas já em ordem alfabética, é o que qualquer pessoa
+faria: olhar só a de cima de cada pilha.
+
+    Ana   Beto  Rui
+    Bia   Leo
+    ->  Ana, Beto, Bia, Leo, Rui
+
+Essa pequena função é o coração de um dos melhores algoritmos de ordenação,
+que você vai montar mais adiante.
+
+Onde se erra: usar < no lugar de <= funciona, mas, nos empates, passa a pegar
+primeiro o da segunda lista. Às vezes essa ordem importa.

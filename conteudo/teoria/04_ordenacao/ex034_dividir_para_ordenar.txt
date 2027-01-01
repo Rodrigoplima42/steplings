@@ -1,0 +1,23 @@
+Merge sort
+
+O nome em inglês é merge sort, ordenação por intercalação. O desenho mostra o
+porquê de ser rápida:
+
+    [6 3 8 1]
+    [6 3]   [8 1]           divide
+    [6] [3] [8] [1]
+    [3 6]   [1 8]           junta
+    [1 3 6 8]
+
+Dá para dividir ao meio log n vezes, e juntar cada andar custa n. O total é
+O(n log n). Com um milhão de itens, são 20 milhões de passos no lugar de um
+trilhão.
+
+Ninguém consegue fazer muito melhor comparando itens: isso está provado.
+
+A função que se chama de novo é recursiva. O caso em que ela não se chama mais
+é o caso base, e sem ele a conta nunca termina. Há uma parte inteira do curso
+só sobre isso.
+
+Onde se erra: parar só quando a lista fica vazia. Uma lista com 1 item se
+divide em uma vazia e nela mesma, e a função nunca chega ao fim.

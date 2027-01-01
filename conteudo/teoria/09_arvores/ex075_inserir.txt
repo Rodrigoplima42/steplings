@@ -1,0 +1,21 @@
+A ordem de chegada muda a forma
+
+Os mesmos valores, inseridos em outra ordem, dão outra árvore:
+
+    [2, 1, 3]        [1, 2, 3]
+
+        2            1
+      1   3            2
+                         3
+
+A da direita virou uma lista ligada: cada busca passa por todos, O(n). É o que
+acontece quando se inserem valores já em ordem, o que é muito comum.
+
+Para evitar isso, existem árvores que se arrumam sozinhas, girando os galhos
+quando um lado fica alto demais. As mais famosas são a AVL e a rubro-negra.
+
+Repare no truque da função: ela sempre devolve a raiz da parte em que mexeu. Com
+isso, o caso da árvore vazia não precisa de tratamento especial.
+
+Onde se erra: chamar inserir(no.direita, valor) sem guardar o resultado. O nó
+novo é criado, mas ninguém aponta para ele.

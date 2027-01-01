@@ -1,0 +1,6 @@
+O código do "a" é 97, mas só há 8 gavetas, de 0 a 7. Um relógio resolve o mesmo problema:
+depois do 12, volta ao 1.
+~
+O resto da divisão de qualquer número por 8 fica entre 0 e 7. Em Python, é o %.
+~
+A linha certa é: return soma % GAVETAS

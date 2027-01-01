@@ -1,0 +1,18 @@
+Completar enquanto se digita
+
+Com 3 mil ruas, testar todas a cada letra ainda é rápido. Com os milhões de
+lugares de um país, não. A busca binária acha o começo em uns 20 passos, e
+depois o custo é só o dos achados.
+
+    testar todos         O(n) a cada letra digitada
+    lista em ordem       O(log n + achados)
+
+Buscadores usam também uma árvore de letras, a trie: cada nó é uma letra, e
+descer por "P", "r", "a" leva direto ao galho com todas as sugestões.
+
+Você notou que "Praia" veio antes de "Praça"? O Python compara pelo código da
+letra, e o do "ç" é maior que o do "i". Para uma ordem alfabética de verdade,
+em português, é preciso uma chave de ordenação que troque "ç" por "c".
+
+Onde se erra: a ordem das condições. O i < len(lugares) vem primeiro. Do
+contrário, no fim da lista, lugares[i] daria IndexError.

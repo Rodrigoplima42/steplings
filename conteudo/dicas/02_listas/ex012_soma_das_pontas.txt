@@ -1,0 +1,6 @@
+Com [1, 3, 4, 8, 11] e o alvo 7, a primeira soma é 1 + 11 = 12, grande demais. Que ponta
+precisa andar para a soma diminuir?
+~
+A esquerda só anda para números maiores. Então ela anda quando a soma está pequena.
+~
+A linha certa é: if soma < alvo:

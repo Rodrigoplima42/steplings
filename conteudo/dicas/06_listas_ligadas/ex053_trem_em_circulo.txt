@@ -1,0 +1,6 @@
+Em uma pista redonda, um carro mais rápido sempre acaba alcançando o mais lento. O que a
+função deve fazer nesse momento?
+~
+Para saber se duas variáveis apontam para o mesmo nó, use is.
+~
+Duas linhas, no fim do while: if tartaruga is lebre: e, dentro, return True

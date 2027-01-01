@@ -1,0 +1,7 @@
+Três pessoas, todas rivais: a vai para o time 1, b e c vão para o 2. Mas b e c também são
+rivais.
+~
+O if cuida de quem ainda não tem time. Falta o outro caso: quem já tem. Compare
+time[rival] com time[pessoa].
+~
+Duas linhas, alinhadas ao if: elif time[rival] == time[pessoa]: e, dentro, return False

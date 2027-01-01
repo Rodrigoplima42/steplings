@@ -1,0 +1,6 @@
+Se você chuta 500 e a resposta é "maior", quantos números saem do jogo de uma vez? E se
+chuta 1?
+~
+O meio entre dois números é a soma deles dividida por 2. Com // o resultado é inteiro.
+~
+A linha certa é: chute = (menor + maior) // 2

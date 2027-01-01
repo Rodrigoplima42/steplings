@@ -1,0 +1,21 @@
+Qual gula funciona?
+
+Há várias escolhas que parecem boas, e quase todas falham:
+
+    a que começa primeiro       pode durar o dia todo
+    a mais curta                pode atrapalhar duas outras
+    a que termina primeiro      funciona sempre
+
+Por que a última dá certo? Pense na melhor solução possível. Troque a primeira
+reunião dela pela que termina mais cedo de todas. Nenhuma outra é atrapalhada,
+porque a sala ficou livre até antes. Então sempre existe uma solução ótima que
+começa com a nossa escolha.
+
+Esse tipo de raciocínio, "trocar e mostrar que não piora", é o jeito mais comum
+de provar que um guloso está certo.
+
+O custo é o da ordenação, O(n log n). Depois, uma passada resolve.
+
+Onde se erra: testar com dois ou três exemplos e concluir que está certo. Os
+gulosos errados acertam a maioria dos casos. Para derrubá-los, é preciso
+procurar o exemplo malvado.

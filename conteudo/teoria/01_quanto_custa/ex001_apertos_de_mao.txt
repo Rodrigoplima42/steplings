@@ -1,0 +1,30 @@
+Contar passos em vez de segundos
+
+Quanto tempo leva um programa? Depende do computador e do que mais está
+aberto nele. Por isso, quem estuda algoritmos conta passos, que são sempre
+os mesmos. Aqui, um passo é uma linha executada dentro de uma função.
+
+Veja uma função que percorre uma lista uma vez:
+
+    def soma(numeros):
+        total = 0
+        for n in numeros:
+            total += n
+        return total
+
+Com 10 números, são uns 20 passos. Com 1.000, uns 2.000. A lista cresce 10
+vezes, e o trabalho também cresce 10 vezes. Esse jeito de crescer se chama
+O(n), que se lê "ó de ene".
+
+Com um laço dentro do outro, cada item passa por todos os outros:
+
+    itens     um laço     laço dentro de laço
+       10          10                     100
+      100         100                  10.000
+    1.000       1.000               1.000.000
+
+Isso é O(n²): 10 vezes mais itens, 100 vezes mais trabalho.
+
+Onde se erra: cortar o trabalho pela metade ajuda, mas não muda o jeito de
+crescer. Metade de n² ainda é O(n²): com 10 vezes mais itens, continuam
+sendo 100 vezes mais passos.

@@ -1,0 +1,20 @@
+Mudar os dados, e não o algoritmo
+
+Havia dois caminhos: ensinar o Dijkstra a pular ruas fechadas, ou entregar a
+ele um mapa sem elas. O segundo é melhor: a função que já funciona continua
+igual, e a novidade fica em uma peça à parte, fácil de testar.
+
+A mesma ideia resolve outros pedidos:
+
+    evitar pedágio        um mapa sem as ruas com pedágio
+    hora do rush          um mapa com os minutos maiores
+    ir a pé               um mapa com calçadas
+
+A função devolve um mapa novo e não mexe no original. O último teste confere
+isso. Quando a obra terminar, o mapa completo ainda está lá.
+
+Com muitas ruas fechadas, seria melhor receber um conjunto, para o in não olhar
+a lista toda.
+
+Onde se erra: apagar chaves de um dicionário enquanto ele é percorrido. O
+Python para com RuntimeError. Montar um novo evita o problema.

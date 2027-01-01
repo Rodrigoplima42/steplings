@@ -1,0 +1,5 @@
+Com [5, 2, 8], o 8 some. Ele é maior que o 5, e nenhuma linha cuida disso.
+~
+O lado esquerdo recebe de volta a árvore já com o valor novo. O direito faz igual.
+~
+Duas linhas: elif valor > no.valor: e, dentro, no.direita = inserir(no.direita, valor)

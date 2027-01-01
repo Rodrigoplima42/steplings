@@ -1,0 +1,17 @@
+A pilha em ordem
+
+Repare nas temperaturas de quem está na pilha: elas sempre diminuem, de baixo
+para cima. Se um dia mais quente chegasse, ele teria tirado os mais frios. É a
+chamada pilha monotônica.
+
+    chega o 25:   [22, 21, 20]  ->  todos respondidos  ->  [25]
+
+Parece um laço dentro do outro, mas cada dia entra na pilha uma vez e sai no
+máximo uma vez. O custo é O(n). Comparar cada dia com todos os seguintes seria
+O(n²).
+
+A mesma ideia responde "qual o próximo preço maior?" e "que prédios veem o
+mar?", quando os mais altos tapam a vista dos que estão atrás.
+
+Onde se erra: guardar na pilha a temperatura em vez da posição. Aí se sabe que
+esquentou, mas não quantos dias levou.

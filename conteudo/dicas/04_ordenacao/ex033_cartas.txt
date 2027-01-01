@@ -1,0 +1,8 @@
+Falta um while. A carta à esquerda do buraco é cartas[buraco - 1].
+~
+O laço tem duas condições: ainda existe algo à esquerda, e esse algo é maior que a carta.
+~
+Dentro do laço são duas linhas: copiar cartas[buraco - 1] para cartas[buraco], e tirar 1
+do buraco.
+~
+A condição é: while buraco > 0 and cartas[buraco - 1] > carta:

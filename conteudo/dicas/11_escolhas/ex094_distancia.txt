@@ -1,0 +1,5 @@
+De "caza" para "casa", a função apaga o z e põe o s: 2 mudanças. Dava para fazer com uma só.
+~
+As três opções já estão calculadas em três variáveis. Uma delas não entra na conta.
+~
+A linha certa é: tabela[i][j] = 1 + min(apagar, por, trocar)

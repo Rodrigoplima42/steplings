@@ -1,0 +1,24 @@
+Trocar memória por tempo
+
+Perguntar "x in lista" parece um passo só, mas o Python olha item por item
+até achar. Em um conjunto, ele calcula onde o item estaria e olha direto lá:
+
+    convidados = ["Ana", "Rui", "Bia"]
+    "Bia" in convidados          # olha os 3
+
+    convidados = {"Ana", "Rui", "Bia"}
+    "Bia" in convidados          # vai direto
+
+Com um milhão de itens, a lista pode precisar de um milhão de olhadas. O
+conjunto continua com cerca de uma. O dicionário funciona do mesmo jeito com
+as chaves.
+
+O preço é a memória: o conjunto guarda uma cópia do que já passou. É uma troca
+muito comum em algoritmos, gastar um pouco de memória para não repetir
+trabalho.
+
+O contador de passos sabe disso: "in" em uma lista soma um passo por item
+olhado, e em um conjunto não soma nada além da própria linha.
+
+Onde se erra: {} cria um dicionário vazio, e não um conjunto. O conjunto vazio
+é set().

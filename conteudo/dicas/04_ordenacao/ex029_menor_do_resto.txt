@@ -1,0 +1,6 @@
+Quando o 5 aparece, ele é menor que o 9, o menor até ali. Quem deveria passar a ser o
+menor?
+~
+A variável menor guarda uma posição, e não um valor. A posição do item novo é o i.
+~
+No lugar do pass: menor = i

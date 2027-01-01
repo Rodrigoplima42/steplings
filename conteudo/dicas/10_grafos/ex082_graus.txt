@@ -1,0 +1,5 @@
+O Leo é amigo do Rui, que está a 1 da Ana. A que distância o Leo está?
+~
+A distância da pessoa já está guardada em longe[pessoa].
+~
+A linha certa é: longe[amigo] = longe[pessoa] + 1

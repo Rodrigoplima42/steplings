@@ -1,0 +1,24 @@
+Árvores
+
+Uma árvore é como uma lista ligada em que cada nó pode ter mais de um
+"próximo". As palavras vêm da árvore de verdade, só que de cabeça para baixo:
+
+    raiz        o nó do alto
+    filhos      os nós logo abaixo
+    folha       um nó sem filhos
+
+Você usa árvores o tempo todo: pastas e arquivos, o menu de um site, a família,
+o organograma de uma empresa.
+
+Elas combinam com recursão porque cada filho é, ele mesmo, a raiz de uma árvore
+menor. Quase toda função de árvore começa igual:
+
+    def quantos(no):
+        if no is None:
+            return 0
+        return 1 + quantos(no.esquerda) + quantos(no.direita)
+
+O caso base é o "não há nó aqui".
+
+Onde se erra: usar a folha como caso base e esquecer do None. Um nó com um
+filho só faz a função chamar o lado que não existe.

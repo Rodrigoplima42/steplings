@@ -1,0 +1,25 @@
+Ordenação por inserção
+
+A parte da esquerda está sempre em ordem. A cada volta, ela ganha mais um
+item, colocado no lugar certo. Quando a volta chega ao fim, está tudo pronto.
+
+O custo depende de como a lista chega:
+
+    já em ordem        cada item só dá uma olhada: O(n)
+    de trás para a     cada item passa por todos os
+    frente             anteriores: O(n²)
+
+Por isso ela é ótima para listas pequenas ou quase prontas, e ruim para as
+grandes e bagunçadas. O sort do Python usa essa mesma ideia nos pedaços
+pequenos.
+
+A ordem das condições importa. O and olha primeiro a da esquerda e, se ela é
+falsa, nem chega à outra:
+
+    if nomes and nomes[0] == "Ana":
+        print("a Ana é a primeira")
+
+Com a lista vazia, nomes[0] daria erro, mas ele nunca é lido.
+
+Onde se erra: em Python, a posição -1 existe e é o último item. Quem esquece
+de parar no começo da lista não recebe um erro: compara com o item errado.

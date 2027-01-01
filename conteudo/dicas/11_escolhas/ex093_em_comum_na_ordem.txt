@@ -1,0 +1,6 @@
+Aperte v e veja a tabela. Em "gato" e "rato", o "a" vale 1. O "t", logo depois, deveria
+valer 2.
+~
+A casa da diagonal, uma linha acima e uma coluna à esquerda, é tabela[i - 1][j - 1].
+~
+A linha certa é: tabela[i][j] = tabela[i - 1][j - 1] + 1

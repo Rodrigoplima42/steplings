@@ -1,0 +1,6 @@
+Para dar 6: terminando com 1 são 3 moedas, com 3 são 2, com 4 são 3. A função guarda a do 4,
+por ser a última testada.
+~
+O min(a, b) devolve o menor dos dois. Compare o melhor até agora com a opção nova.
+~
+A linha certa é: melhor = min(melhor, 1 + tabela[valor - moeda])

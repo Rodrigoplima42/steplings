@@ -1,0 +1,7 @@
+Aperte v e vá ao fim. O laço para assim que uma das listas acaba. O que ficou para trás na
+outra?
+~
+O que sobrou de a é a[i:], do i até o fim. Uma das duas sobras é sempre vazia, então dá
+para juntar as duas sem perguntar qual é.
+~
+A última linha: return junta + a[i:] + b[j:]

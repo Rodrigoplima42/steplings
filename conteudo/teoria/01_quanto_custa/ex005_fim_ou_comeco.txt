@@ -1,0 +1,18 @@
+O que custa mexer em uma lista
+
+Uma lista do Python guarda os itens lado a lado na memória, como cadeiras
+numeradas. Por isso ir a uma posição é imediato. O preço aparece quando se
+mexe no meio: os que vêm depois precisam mudar de cadeira.
+
+    lista.append(x)       # O(1)
+    lista.pop()           # O(1)
+    lista.insert(0, x)    # O(n): todos andam
+    lista.pop(0)          # O(n): todos andam
+    lista.remove(x)       # O(n): procura e depois puxa
+
+Se você precisa mexer nas duas pontas, há o deque, que aparece mais adiante.
+
+No dia a dia, lista[::-1] já devolve a lista invertida.
+
+Onde se erra: chamar insert(0, x) dentro de um laço. Com 10 itens ninguém
+percebe, e com 100 mil o programa parece travado.

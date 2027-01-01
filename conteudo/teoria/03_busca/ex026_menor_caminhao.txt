@@ -1,0 +1,19 @@
+Duas funções em vez de uma difícil
+
+Calcular direto a menor carga é difícil. Conferir se uma carga serve é fácil:
+basta encher o caminhão e contar. A busca binária transforma a segunda em
+resposta para a primeira.
+
+Esse truque funciona quando a resposta tem um limite: se 8 serve, 9 e 10 também
+servem. Exemplos do mesmo tipo:
+
+    a menor velocidade para chegar a tempo
+    o maior tamanho de letra que cabe na tela
+    o menor número de caixas de supermercado abertos
+
+Repare que aqui o laço é inicio < fim, e não <=, e que o fim vira meio, e não
+meio - 1. São as duas metades do mesmo combinado: o fim ainda pode ser a
+resposta. Quando sobra um só, é ele.
+
+Onde se erra: misturar os dois combinados. Usar fim = meio junto com
+inicio <= fim faz um laço que não termina.

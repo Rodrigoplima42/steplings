@@ -1,0 +1,20 @@
+Levar informação para baixo
+
+Até aqui, as respostas vinham de baixo para cima: a altura dos filhos dava a do
+pai. Neste exercício, a informação desce: cada chamada recebe os limites que os
+nós de cima impuseram.
+
+    5:  entre -inf e inf
+    3:  entre -inf e 5       (desceu à esquerda do 5)
+    6:  entre 3 e 5          (desceu à direita do 3)   não cabe!
+
+São as duas direções da recursão: o que o pai conta ao filho vai nos
+parâmetros, e o que o filho conta ao pai vai no return.
+
+float("inf") é o infinito do Python. É maior que qualquer número, e serve de
+limite quando ainda não há nenhum.
+
+Outro jeito de resolver é ler a árvore em ordem e ver se a lista sai crescente.
+
+Onde se erra: comparar cada nó só com os próprios filhos. A resposta sai certa
+em quase todos os casos, e os testes simples não percebem o defeito.

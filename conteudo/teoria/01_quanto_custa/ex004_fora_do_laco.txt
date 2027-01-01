@@ -1,0 +1,21 @@
+Laços escondidos
+
+Este código parece ter um laço só, mas tem dois:
+
+    for aluno in alunos:
+        if aluno in aprovados:      # percorre a lista aprovados
+            print(aluno)
+
+Várias coisas do Python percorrem a lista inteira por baixo dos panos:
+
+    max(lista)    min(lista)    sum(lista)
+    x in lista    lista.count(x)
+    lista[1:]     sorted(lista)
+
+Uma vez só, não há problema. Dentro de um laço, cada uma delas transforma O(n)
+em O(n²).
+
+O contador de passos daqui sabe disso e cobra um passo por item.
+
+Onde se erra: tirar do laço algo que muda a cada volta. Antes de mover uma
+linha, veja se tudo o que ela usa fica igual do começo ao fim.

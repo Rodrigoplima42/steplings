@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="steplings">
+  <title>steplings</title>
+  <circle cx="120" cy="120" r="112" fill="#BFE8D0"/>
+  <circle cx="120" cy="120" r="112" fill="none" stroke="#7DBE9B" stroke-width="6"/>
+  <!-- labirinto -->
+  <path d="M104 14 V34 H132 M132 34 V48 M152 18 V30 M16 104 H42 V128 M224 100 H212 M22 134 H28" fill="none" stroke="#8FCBAA" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- rabo -->
+  <path d="M160 150 C196 150 212 130 204 112 C198 98 182 104 187 116" fill="none" stroke="#6B4426" stroke-width="10" stroke-linecap="round"/>
+  <path d="M160 150 C196 150 212 130 204 112 C198 98 182 104 187 116" fill="none" stroke="#F5B5A2" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- orelhas -->
+  <circle cx="70" cy="66" r="31" fill="#C08A5E" stroke="#6B4426" stroke-width="3"/>
+  <circle cx="71" cy="68" r="20" fill="#F5B5A2"/>
+  <g transform="translate(240 0) scale(-1 1)">
+  <circle cx="70" cy="66" r="31" fill="#C08A5E" stroke="#6B4426" stroke-width="3"/>
+  <circle cx="71" cy="68" r="20" fill="#F5B5A2"/>
+  </g>
+  <!-- cabeça -->
+  <path d="M120 58 C154 58 174 82 174 108 C174 142 150 168 120 168 C90 168 66 142 66 108 C66 82 86 58 120 58 Z" fill="#C08A5E" stroke="#6B4426" stroke-width="3"/>
+  <path d="M112 62 C112 52 118 48 124 50 C121 54 124 57 130 55 C130 60 127 63 124 64 Z" fill="#9C6A42" stroke="#6B4426" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M120 104 C138 100 152 112 150 128 C148 144 134 150 120 150 C106 150 92 144 90 128 C88 112 102 100 120 104 Z" fill="#FBE9D2"/>
+  <!-- bigodes -->
+  <path d="M88 118 L58 112 M88 125 L58 127 M152 118 L182 112 M152 125 L182 127" stroke="#6B4426" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- focinho e dentes -->
+  <path d="M113 125 h14 v8 a3 3 0 0 1 -3 3 h-3 l-1 -2 l-1 2 h-3 a3 3 0 0 1 -3 -3 Z" fill="#FFFFFF" stroke="#C9BFC4" stroke-width="1.5"/>
+  <path d="M106 121 Q113 129 120 121 Q127 129 134 121" fill="none" stroke="#6B4426" stroke-width="3" stroke-linecap="round"/>
+  <path d="M111 109 Q120 103 129 109 Q128 118 120 119 Q112 118 111 109 Z" fill="#F0788C"/><path d="M116 109 q3 -2 6 -1" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <ellipse cx="92" cy="95" rx="9" ry="11" fill="#2B1B12"/><circle cx="95" cy="91" r="3.4" fill="#FFFFFF"/>
+  <ellipse cx="148" cy="95" rx="9" ry="11" fill="#2B1B12"/><circle cx="151" cy="91" r="3.4" fill="#FFFFFF"/>
+  <ellipse cx="77" cy="113" rx="8" ry="5" fill="#F59AA6" opacity="0.8"/>
+  <ellipse cx="163" cy="113" rx="8" ry="5" fill="#F59AA6" opacity="0.8"/>
+  <!-- terminal -->
+  <rect x="36" y="138" width="168" height="80" rx="12" fill="#1C2733" stroke="#46586B" stroke-width="3"/>
+  <circle cx="52" cy="151" r="3.6" fill="#FF6B5E"/><circle cx="64" cy="151" r="3.6" fill="#FFC043"/><circle cx="76" cy="151" r="3.6" fill="#3DD68C"/>
+  <path d="M54 169 l10 10 M64 169 l-10 10" stroke="#FF6B5E" stroke-width="5" stroke-linecap="round"/>
+  <path d="M78 174 H128" stroke="#5B6B7C" stroke-width="6" stroke-linecap="round"/>
+  <path d="M52 197 l6 6 l10 -12" fill="none" stroke="#3DD68C" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M78 197 H160" stroke="#3DD68C" stroke-width="6" stroke-linecap="round"/>
+  <!-- queijo -->
+  <path d="M96 152 L145 132 Q150 141 149 152 Z" fill="#FFE07A" stroke="#B87A12" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M96 152 H149 V168 H96 Z" fill="#FFC93C" stroke="#B87A12" stroke-width="2.500" stroke-linejoin="round"/>
+  <circle cx="111" cy="161" r="4" fill="#E09B1E"/><circle cx="126" cy="158" r="3" fill="#E09B1E"/><circle cx="138" cy="163" r="3.4" fill="#E09B1E"/>
+  <!-- patas -->
+  <g fill="#C08A5E" stroke="#6B4426" stroke-width="2.5"><ellipse cx="91" cy="150" rx="11" ry="9"/><ellipse cx="154" cy="150" rx="11" ry="9"/></g>
+  <path d="M94 146 h8 M94 153 h8 M143 146 h8 M143 153 h8" stroke="#6B4426" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

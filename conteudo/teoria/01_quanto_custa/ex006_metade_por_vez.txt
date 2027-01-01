@@ -1,0 +1,22 @@
+O logaritmo sem susto
+
+"Quantas vezes dá para dividir n por 2 até chegar a 1?" Essa pergunta tem um
+nome: logaritmo, ou log n. É só isso.
+
+O que ele tem de especial é crescer muito devagar:
+
+    n                  divisões
+    8                         3
+    1.000                     9
+    1.000.000                19
+    1.000.000.000            29
+
+Mil vezes mais itens custam só 10 divisões a mais. Um algoritmo que joga fora
+metade do problema a cada passo é O(log n), e é quase tão bom quanto O(1).
+
+A conta também funciona ao contrário: dobrando 1 a cada passo, em 20 passos
+você passa de um milhão. É por isso que uma folha dobrada 42 vezes, se fosse
+possível, chegaria à Lua.
+
+Onde se erra: achar que tirar uma quantidade fixa, como 100 por vez, dá no
+mesmo. Isso ainda é O(n), só que com passos maiores.

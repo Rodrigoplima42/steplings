@@ -1,0 +1,5 @@
+Para "abacate", a função responde "a". Quantas vezes o "a" aparece?
+~
+Uma vez só quer dizer que a conta é igual a 1.
+~
+A linha certa é: if contas[letra] == 1:

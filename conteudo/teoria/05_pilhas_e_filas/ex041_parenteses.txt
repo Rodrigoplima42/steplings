@@ -1,0 +1,21 @@
+O último a entrar é o primeiro a sair
+
+Uma pilha é como uma pilha de pratos: só se põe e se tira de cima. Em Python,
+uma lista comum serve:
+
+    pratos = []
+    pratos.append("azul")
+    pratos.append("verde")
+    pratos.pop()              # "verde"
+    pratos[-1]                # "azul", sem tirar
+
+Pôr e tirar do fim custa um passo, por maior que seja a lista. Tirar do
+começo, com pop(0), é outra história: todos os outros itens precisam andar uma
+casa.
+
+Pilhas aparecem sempre que algo fica pela metade enquanto outra coisa
+acontece: o Ctrl+Z desfaz a última mudança primeiro, o botão Voltar do
+navegador abre a última página, e uma função espera a que ela chamou terminar.
+
+Onde se erra: contar quantos abrem e quantos fecham não basta. Em ")(" a conta
+bate, e o texto está errado.

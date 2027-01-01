@@ -1,0 +1,5 @@
+O sum dá erro com uma lista que tem outra dentro. Que função sabe somar uma lista assim?
+~
+Uma lista de dentro é o mesmo problema, só que menor. É a hora de chamar a si mesma.
+~
+A linha certa é: total += soma_tudo(item)

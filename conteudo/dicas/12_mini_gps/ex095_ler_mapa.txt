@@ -1,0 +1,5 @@
+Se dá para ir da Casa à Praça em 4 minutos, quanto se leva da Praça à Casa?
+~
+Você já fez isto com as amizades. É a linha de cima, com a e b trocados.
+~
+A linha que falta: ruas.setdefault(b, {})[a] = int(minutos)

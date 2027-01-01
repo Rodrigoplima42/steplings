@@ -1,0 +1,5 @@
+Aperte v e veja o valor de folhas: 16, 14, 12... Ele deveria ser 16, 8, 4...
+~
+Dividir ao meio, sem sobrar vírgula, é usar // com 2.
+~
+A linha certa é: folhas //= 2

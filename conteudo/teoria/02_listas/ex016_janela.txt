@@ -1,0 +1,17 @@
+Reaproveitar a conta anterior
+
+Com 1.000 dias e janelas de 100, somar do zero dá uns 100 mil passos.
+Deslizando, são uns 3 mil, e o tamanho da janela deixa de importar.
+
+    somar de novo      O(n × k)
+    deslizar           O(n)
+
+A ideia vale sempre que dá para "desfazer" a saída de um item. Com a soma é
+fácil: basta subtrair. Também funciona para contar letras em um trecho de
+texto ou calcular a média dos últimos 7 dias, aquela dos gráficos de notícias.
+
+Com o maior valor da janela não dá: se o maior sai, é preciso saber qual era o
+segundo. Para isso existe outra técnica, com uma fila.
+
+Onde se erra: a posição de quem sai. Uma janela de k itens que termina em i
+começa em i - k + 1, então quem acabou de sair é o i - k.

@@ -1,0 +1,20 @@
+Guardar de onde veio
+
+Anotar o caminho inteiro para cada lugar gastaria muita memória: seriam listas
+quase iguais. Basta anotar o último passo. O resto se descobre voltando:
+
+    Praia  <-  Praça  <-  Escola  <-  Casa
+
+O caminho direto da Casa à Praça leva 4 minutos. Pela Escola, 2 + 1 = 3. O GPS
+descobre sozinho que o desvio compensa, porque troca o veio_de quando acha algo
+melhor.
+
+A função para quando o destino sai da fila. Nesse momento, nenhum outro caminho
+pode ser mais curto, porque a fila entrega sempre o menor tempo.
+
+Mapas de verdade têm milhões de cruzamentos. Para não olhar para o lado errado,
+eles dão preferência a quem está na direção do destino. É o algoritmo A*,
+"A estrela": um Dijkstra com um palpite.
+
+Onde se erra: trocar o melhor e esquecer de trocar o veio_de. O tempo sai
+certo, e o caminho mostrado, não.

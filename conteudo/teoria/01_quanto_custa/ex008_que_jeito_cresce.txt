@@ -1,0 +1,19 @@
+A tabela que vale a pena decorar
+
+Do mais rápido para o mais lento, com quantos passos cada um dá:
+
+    custo         n = 10    n = 1.000    n = 1.000.000
+    O(1)               1            1                1
+    O(log n)           3           10               20
+    O(n)              10        1.000        1 milhão
+    O(n log n)        33       10.000       20 milhões
+    O(n²)            100     1 milhão        1 trilhão
+
+Um computador faz uns 10 milhões de passos de Python por segundo. O(n²) com um
+milhão de itens levaria mais de um dia; O(n log n), dois segundos.
+
+Medir com tamanhos diferentes é o que se faz na prática quando o código é
+grande demais para ler. Uma medida só não diz nada: é preciso ver como cresce.
+
+Onde se erra: decidir por uma lista pequena. Com 10 itens, tudo é rápido, e um
+O(n²) simples pode até ganhar de um O(n log n) mais complicado.

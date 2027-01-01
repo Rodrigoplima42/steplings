@@ -1,0 +1,17 @@
+Uma fila que dá a volta
+
+Tirar do começo e pôr no fim transforma a fila em uma roda. O deque tem um
+método só para isso:
+
+    roda = deque(["Ana", "Rui", "Bia"])
+    roda.rotate(-1)          # deque(["Rui", "Bia", "Ana"])
+
+O sistema operacional do seu computador faz o mesmo com os programas. Cada um
+usa o processador por um instante e volta para o fim da fila. A troca é tão
+rápida que todos parecem rodar ao mesmo tempo. Isso se chama round-robin.
+
+Este problema é antigo e famoso: é o problema de Josefo, de um historiador do
+primeiro século que contou uma história parecida, mas bem menos divertida.
+
+Onde se erra: usar posições em uma lista e ir apagando. Cada saída muda a
+posição dos outros, e é fácil pular alguém.

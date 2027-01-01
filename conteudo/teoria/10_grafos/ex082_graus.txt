@@ -1,0 +1,21 @@
+Seis graus de separação
+
+Existe a ideia de que duas pessoas quaisquer do mundo estão ligadas por umas
+seis amizades. Em redes sociais, a média medida é ainda menor, entre 3 e 5.
+
+A razão é o crescimento rápido. Se cada um tem 100 amigos diferentes:
+
+    distância 1             100
+    distância 2          10.000
+    distância 3       1 milhão
+    distância 4     100 milhões
+
+O dicionário longe faz dois papéis: guarda a resposta e marca quem já foi
+visitado. Não é preciso um conjunto à parte.
+
+Isso só vale quando todas as ligações custam o mesmo. Se uma estrada tem 5 km e
+outra tem 80, a menor quantidade de estradas não é o caminho mais curto. Para
+esse caso existe o algoritmo de Dijkstra, daqui a pouco.
+
+Onde se erra: usar uma pilha no lugar da fila. As pessoas seriam visitadas do
+mesmo jeito, mas com distâncias maiores que as verdadeiras.

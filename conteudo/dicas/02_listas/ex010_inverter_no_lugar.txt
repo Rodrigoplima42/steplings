@@ -1,0 +1,6 @@
+Aperte v e siga as setas. A lista fica certa no meio do caminho e depois volta a ser o que
+era.
+~
+Quando a seta esquerda passa a direita, todas as trocas já foram feitas.
+~
+A linha certa é: while esquerda < direita:

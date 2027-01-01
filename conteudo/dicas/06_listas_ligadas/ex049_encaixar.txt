@@ -1,0 +1,7 @@
+Aperte v e vá até o fim. O 3 sumiu, e o 2 aponta para ele mesmo. Em que linha a ligação com
+o 3 foi apagada?
+~
+Enquanto o atual ainda aponta para o 3, o novo pode copiar essa ligação.
+~
+Troque as duas linhas de ordem: primeiro novo.proximo = atual.proximo, depois
+atual.proximo = novo

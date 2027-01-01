@@ -1,0 +1,22 @@
+Grafos
+
+Pontos e ligações descrevem uma quantidade enorme de coisas:
+
+    pontos              ligações
+    cidades             estradas
+    pessoas             amizades
+    páginas da web      links
+    tarefas             "esta vem antes daquela"
+
+Uma árvore é um grafo sem voltas. Uma lista ligada também é.
+
+Há ligações de mão dupla, como a amizade, e de mão única, como seguir alguém em
+uma rede social. Nas de mão única, anota-se só um lado.
+
+O outro jeito de guardar é uma tabela com todos contra todos. Ela responde na
+hora se dois pontos estão ligados, mas ocupa n² casas. Em uma rede com um milhão
+de pessoas, isso não cabe em lugar nenhum. A lista de vizinhos só ocupa o que
+existe.
+
+Onde se erra: um ponto sem nenhuma ligação não aparece no dicionário. Se ele
+importa, precisa ser acrescentado à parte.

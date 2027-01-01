@@ -1,0 +1,15 @@
+Aproveitar o que já está pronto
+
+Com esse detalhe, uma lista em ordem custa uma passada só: O(n). Uma quase em
+ordem, umas poucas. O pior caso continua O(n²), quando ela chega ao contrário.
+
+    lista           sem o aviso     com o aviso
+    em ordem        O(n²)           O(n)
+    bagunçada       O(n²)           O(n²)
+
+Dados quase em ordem são muito comuns: uma lista de ontem com três nomes novos
+no fim, por exemplo. O sort do Python foi feito pensando nisso: ele procura
+trechos que já estão em ordem e só os intercala.
+
+Onde se erra: pôr o trocou = False antes do laço de fora. Depois da primeira
+troca, ele nunca mais volta a ser False, e a parada não acontece.

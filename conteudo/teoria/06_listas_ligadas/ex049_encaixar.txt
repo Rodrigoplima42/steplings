@@ -1,0 +1,17 @@
+Primeiro segure, depois solte
+
+Pense em uma corrente de pessoas de mãos dadas. Para alguém entrar no meio,
+primeiro ele dá a mão ao de trás, e só depois o da frente solta e segura a
+dele. Se o da frente solta antes, o resto da corrente vai embora.
+
+    1 ---> 3            1 ---> 3
+                              ^
+           2                  2           novo.proximo = 3
+    
+    1 ---> 2 ---> 3                       atual.proximo = 2
+
+Encaixar custa O(1), por maior que seja a lista: ninguém é empurrado. Achar o
+lugar certo é que pode custar O(n).
+
+Onde se erra: criar um laço sem querer. Um nó que aponta para si mesmo faz
+qualquer função que percorre a lista não terminar.

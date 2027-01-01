@@ -1,0 +1,19 @@
+Economizar memória na tabela
+
+A função distancia daqui é a mesma de antes, mas guarda só duas linhas da
+tabela: a anterior e a atual. Para calcular uma linha, só a de cima importa.
+
+    tabela inteira      memória O(a × b)
+    duas linhas         memória O(b)
+
+É uma economia comum em programação dinâmica. O preço é não poder voltar pela
+tabela para saber quais foram as mudanças.
+
+Outro detalhe: (a[i - 1] != b[j - 1]) vale True ou False, e o Python soma isso
+como 1 ou 0. Então trocar por uma letra igual não custa nada.
+
+Um GPS de verdade só sugere quando a distância é pequena. Para "xyz", o mais
+parecido não tem nada a ver, e seria melhor dizer que não achou.
+
+Onde se erra: comparar maiúsculas com minúsculas. "escola" e "Escola" ficam a 1
+de distância. É melhor passar os dois para minúsculas antes.

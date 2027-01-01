@@ -1,0 +1,6 @@
+Se um caminhão de 8 toneladas dá conta, vale a pena testar um de 10? E um de 7?
+~
+O meio serve e pode ser a resposta, então ele precisa continuar entre os possíveis. O que
+sai são os maiores que ele.
+~
+No lugar da linha marcada: fim = meio

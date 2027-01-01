@@ -1,0 +1,27 @@
+Busca em largura
+
+Jogue uma pedra na água: a onda chega primeiro ao que está perto. A busca em
+largura anda assim. Por isso, a primeira vez que ela chega a um lugar é sempre
+pelo menor caminho.
+
+Quem faz a onda é a fila. O primeiro a entrar é o primeiro a sair:
+
+    from collections import deque
+
+    fila = deque(["Ana", "Rui"])
+    fila.append("Bia")
+    fila.popleft()            # "Ana"
+
+Troque a fila por uma pilha, e a busca vira outra: a busca em profundidade,
+que segue um corredor até o fim antes de tentar o próximo. Ela também acha uma
+saída, mas não garante que seja a mais perto.
+
+O veio_de faz dois trabalhos. Ele evita que o ratinho ande em círculos, porque
+um lugar que já está lá não entra de novo. E ele guarda o caminho: do queijo,
+dá para voltar de lugar em lugar até o começo.
+
+A mesma busca serve para tudo o que é feito de lugares e ligações: a rota com
+menos paradas no metrô ou quantos amigos separam duas pessoas.
+
+Onde se erra: marcar o lugar só quando ele sai da fila. Até lá, os vizinhos
+põem o mesmo lugar na fila várias vezes, e o trabalho cresce.

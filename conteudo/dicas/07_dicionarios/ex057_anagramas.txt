@@ -1,0 +1,6 @@
+Ponha as letras de "roma" em ordem alfabética. Faça o mesmo com "amor". O que você nota?
+~
+O sorted("roma") devolve uma lista de letras, e uma lista não pode ser chave. O "".join
+junta as letras em um texto.
+~
+A linha certa é: chave = "".join(sorted(palavra))

@@ -1,0 +1,5 @@
+Em [7, 2, 9, 4], quais dois números dão a maior diferença? O que eles têm de especial?
+~
+O max(numeros) acha o maior, e o min(numeros), o menor. Cada um passa pela lista uma vez.
+~
+A função fica com uma linha só: return max(numeros) - min(numeros)

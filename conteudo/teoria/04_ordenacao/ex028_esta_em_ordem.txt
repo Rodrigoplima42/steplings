@@ -1,0 +1,18 @@
+Vizinhos bastam
+
+Não é preciso comparar todos com todos. Se cada um está em ordem com o
+seguinte, a lista inteira está: se a ≤ b e b ≤ c, então a ≤ c.
+
+Em uma lista de n itens há n - 1 pares de vizinhos, como há 4 espaços entre 5
+dedos. Esse "menos 1" aparece o tempo todo, e errar por ele é tão comum que
+tem nome em inglês: off-by-one.
+
+O Python tem um atalho que entrega os pares prontos:
+
+    from itertools import pairwise
+
+    for a, b in pairwise([1, 3, 8]):
+        print(a, b)          # 1 3, depois 3 8
+
+Onde se erra: usar < no lugar de <= ao dizer que está certo. Dois iguais lado
+a lado também estão em ordem.

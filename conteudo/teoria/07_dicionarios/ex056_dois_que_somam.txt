@@ -1,0 +1,19 @@
+Perguntar ao passado
+
+O jeito direto compara todos com todos, O(n²). A virada é trocar a pergunta.
+Em vez de "existe outro que, somado a este, dá o alvo?", pergunte "eu já vi o
+número que falta?". Um dicionário responde a isso na hora.
+
+    itens     todos com todos    com dicionário
+    1.000             500 mil             1.000
+
+É a mesma pergunta do exercício das duas pontas. Compare:
+
+    duas pontas       precisa de ordem, não gasta memória
+    dicionário        qualquer ordem, gasta memória
+
+Este é, talvez, o problema mais famoso das entrevistas de programação, com o
+nome de "two sum".
+
+Onde se erra: anotar o número antes de procurar o que falta. Com o alvo 10 e
+um 5 só, a função acharia o próprio 5 e diria que ele soma com ele mesmo.

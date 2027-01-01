@@ -1,0 +1,22 @@
+Somar é diferente de multiplicar
+
+Dois laços podem estar um depois do outro ou um dentro do outro. A diferença
+é enorme:
+
+    for a in lista:        # n voltas
+        ...
+    for b in lista:        # mais n voltas: 2n
+        ...
+
+    for a in lista:
+        for b in lista:    # n voltas para cada a: n * n
+            ...
+
+Com 1.000 itens, são 2 mil contra 1 milhão.
+
+Na notação O, as constantes são deixadas de lado: 2n, 3n e 10n são todos O(n),
+porque crescem do mesmo jeito. O que decide é a parte que mais cresce, então
+n² + n é só O(n²).
+
+Onde se erra: contar laços sem olhar onde estão. Três laços seguidos ainda são
+O(n).

@@ -1,0 +1,7 @@
+Depois do passo 1, os discos menores estão no pino do meio. De onde a última chamada deve
+tirá-los?
+~
+Os parâmetros são: de onde sai, o pino livre para ajudar, para onde vai. No passo 3, sai do
+meio, e quem está livre é a origem.
+~
+A linha certa é: depois = mover(discos - 1, meio, origem, destino)

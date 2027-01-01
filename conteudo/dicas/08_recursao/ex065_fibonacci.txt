@@ -1,0 +1,5 @@
+Para calcular fib(5), a função calcula fib(3) duas vezes. Com números maiores, isso explode.
+~
+A chave é o n, e o valor é a resposta dele.
+~
+A linha que falta, antes do return: prontos[n] = resposta

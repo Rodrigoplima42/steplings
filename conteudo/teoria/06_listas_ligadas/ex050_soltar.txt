@@ -1,0 +1,19 @@
+Sempre um passo atrás
+
+Um nó sabe quem vem depois, mas não quem vem antes. Se você parar em cima do
+que quer tirar, já é tarde: quem precisa mudar é o anterior. Por isso a função
+olha para anterior.proximo.
+
+O primeiro é um caso à parte, porque não tem anterior. A função devolve o novo
+começo da lista, e quem a chamou precisa guardá-lo:
+
+    lista = soltar(lista, 4)
+
+Um truque comum para evitar esse caso é pôr um nó falso na frente. Assim todos
+têm um anterior.
+
+O que acontece com o nó solto? Quando ninguém mais aponta para ele, o Python o
+apaga da memória sozinho. Em C, é o programador que precisa fazer isso.
+
+Onde se erra: chamar soltar(lista, 4) sem guardar o resultado. Se o 4 era o
+primeiro, a variável lista continua apontando para ele.

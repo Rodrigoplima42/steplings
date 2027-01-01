@@ -1,0 +1,6 @@
+Na segunda janela do desenho, só o 1 é novo, e só o 5 foi embora. Somar tudo de novo é
+trabalho repetido.
+~
+Quem entra é vendas[i]. Quem sai está k posições antes: vendas[i - k].
+~
+A linha certa é: soma += vendas[i] - vendas[i - k]

@@ -1,0 +1,6 @@
+A rua fechada é ("Praça", "Escola"). Na Escola, olhando para a Praça, a função procura
+("Escola", "Praça") e não acha.
+~
+Basta mais uma pergunta, com os dois nomes trocados, ligada por or.
+~
+A linha certa é: if (lugar, vizinho) in fechadas or (vizinho, lugar) in fechadas:

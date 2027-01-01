@@ -1,0 +1,7 @@
+Aperte v. Depois que a Ana é atendida, o Rui está na saída. A Bia chega e é virada em cima
+dele. Quem sai primeiro?
+~
+Se a saída ainda tem alguém, essa pessoa chegou antes de todos os da entrada. Então não é
+hora de virar.
+~
+A linha certa é: if not self.saida:

@@ -1,0 +1,12 @@
+Siga o texto "(a[b)c]" com o dedo. Quando chega o ), o último que abriu foi o [. Eles
+não combinam, e a função deveria parar ali e dizer que está errado.
+~
+Nesse momento, abriu vale "[" e letra vale ")". Quem deveria ter aberto é PAR[letra], que
+vale "(". Compare o abriu com ele.
+~
+É um if com um return dentro, logo abaixo da linha do pop. O sinal de diferente é !=
+~
+As duas linhas, com o if alinhado ao abriu:
+
+    if abriu != PAR[letra]:
+        return False

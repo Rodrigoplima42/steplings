@@ -1,0 +1,17 @@
+Ordenação por bolha
+
+É a mais famosa, porque é fácil de explicar, e uma das mais lentas. Cada item
+só anda uma casa por troca. O que está na outra ponta demora a chegar.
+
+Depois da primeira passada, o maior está no fim. Depois da segunda, o segundo
+maior também. Por isso a passada seguinte pode parar um pouco antes, que é o
+que faz o "- passada" no range:
+
+    5 1 4 2
+    1 4 2 | 5
+    1 2 | 4 5
+
+O custo é O(n²), como na seleção.
+
+Onde se erra: usar >= na comparação. Os iguais trocam de lugar sem precisar, e
+quem tinha chegado primeiro deixa de vir primeiro.

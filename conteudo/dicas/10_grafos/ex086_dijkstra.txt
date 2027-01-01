@@ -1,0 +1,6 @@
+De A até C é 1 minuto, e de C até B são 2. Quanto demora de A até B, passando por C?
+~
+A variável tempo diz quanto se levou para chegar ao lugar atual. minutos é só a última
+estrada.
+~
+A linha certa é: novo = tempo + minutos

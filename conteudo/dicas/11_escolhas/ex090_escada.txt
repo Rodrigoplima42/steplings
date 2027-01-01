@@ -1,0 +1,6 @@
+Para 3 degraus: 1+1+1, 1+2 e 2+1. Dois deles terminam com um passo de 1, e um termina com um
+passo de 2.
+~
+A tabela já tem as respostas menores. Some as duas últimas.
+~
+A linha certa é: tabela.append(tabela[degrau - 1] + tabela[degrau - 2])

@@ -1,0 +1,20 @@
+O módulo bisect
+
+O Python já traz essa busca pronta:
+
+    import bisect
+
+    alturas = [150, 160, 170, 180]
+    bisect.bisect_left(alturas, 165)     # 2
+    bisect.insort(alturas, 165)          # já põe no lugar
+
+Achar o lugar custa O(log n). Pôr o item lá custa O(n), porque os seguintes
+andam uma casa. Mesmo assim, é melhor do que ordenar tudo de novo.
+
+Há duas versões, e a diferença aparece nos empates:
+
+    bisect.bisect_left([1, 4, 4, 9], 4)     # 1, antes dos iguais
+    bisect.bisect_right([1, 4, 4, 9], 4)    # 3, depois deles
+
+Onde se erra: usar o bisect em uma lista fora de ordem. Ele não reclama. Só
+devolve uma posição sem sentido.

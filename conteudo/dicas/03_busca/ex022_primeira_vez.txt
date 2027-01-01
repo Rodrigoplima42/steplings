@@ -1,0 +1,6 @@
+Em [1, 4, 4, 4, 9], o meio é o segundo 4. Ele serve como resposta provisória, mas pode
+haver outro antes.
+~
+Procurar só à esquerda do meio é o que a função já faz quando o valor é grande demais.
+~
+No lugar do break: fim = meio - 1

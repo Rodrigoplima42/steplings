@@ -1,0 +1,17 @@
+Cada pergunta vale metade
+
+Com um chute no meio, a resposta "maior" ou "menor" sempre elimina metade dos
+números. Em 10 chutes, acaba qualquer dúvida entre 1.000 números, porque
+2 multiplicado por si mesmo 10 vezes dá 1.024.
+
+Chutar perto da ponta é uma aposta: se errar, quase nada foi eliminado.
+
+É o mesmo raciocínio do jogo das vinte perguntas. Com perguntas que dividem
+bem, 20 respostas de "sim ou não" separam mais de um milhão de coisas.
+
+Os programadores usam isso até para achar defeitos: se a versão 100 funciona
+e a 200 não, testa-se a 150, depois a 175... O comando git bisect faz
+exatamente isso.
+
+Onde se erra: esquecer de tirar o próprio chute dos possíveis. Ele já foi
+descartado, então o menor vira chute + 1, e não chute.

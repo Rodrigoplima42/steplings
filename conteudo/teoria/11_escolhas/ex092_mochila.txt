@@ -1,0 +1,23 @@
+Por que não ser guloso?
+
+Parece uma boa ideia levar primeiro o que vale mais por quilo. Mas, com um
+limite de 5 kg:
+
+    objeto     peso   valor   por quilo
+    A             3      10         3,3
+    B             5      15         3,0
+
+O guloso leva o A, e os 2 kg que sobram ficam vazios: total 10. Levando só o B,
+seriam 15.
+
+Testar todas as combinações é O(2ⁿ). A tabela é O(n × limite), muito menos.
+
+Repare que o laço de dentro anda de trás para a frente. Assim, melhor[p - peso]
+ainda é a resposta sem o objeto atual, e ele não entra duas vezes. De frente
+para trás, o mesmo objeto poderia ser repetido à vontade, o que resolve outro
+problema.
+
+A mochila aparece em investimentos, cortes de madeira e carga de aviões.
+
+Onde se erra: confundir peso com valor na tupla. O programa roda e dá uma
+resposta que parece razoável.

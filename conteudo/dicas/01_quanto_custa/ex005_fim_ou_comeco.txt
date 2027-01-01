@@ -1,0 +1,7 @@
+Imagine uma fila no cinema. Entrar no fim não incomoda ninguém. Entrar na frente faz todo
+mundo dar um passo para trás.
+~
+Com append, o primeiro a entrar fica na frente. Então o primeiro a entrar precisa ser o
+último da lista. O reversed(lista) percorre a lista de trás para a frente.
+~
+As duas linhas: for item in reversed(lista): e, dentro dele, nova.append(item)

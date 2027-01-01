@@ -1,0 +1,5 @@
+O laço para quando no vale None. O que faz o no mudar?
+~
+Cada nó guarda o seguinte em no.proximo. No último, ele é None, e o laço termina.
+~
+A linha que falta: no = no.proximo

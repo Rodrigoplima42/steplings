@@ -1,0 +1,18 @@
+Tempo constante
+
+Quando o número de passos não depende do tamanho da entrada, o custo é O(1),
+que se chama tempo constante. Não quer dizer um passo só: podem ser 5 ou 20,
+desde que sejam sempre os mesmos.
+
+São O(1) em Python:
+
+    lista[500]          # ir a uma posição
+    lista.append(7)     # pôr no fim
+    len(lista)          # o tamanho já fica guardado
+    dicionario["ana"]   # ir a uma chave
+
+Nem sempre existe uma conta que troque o laço. Vale a pena procurar quando os
+números seguem um padrão, como os pares de fora para dentro.
+
+Onde se erra: a conta com / no lugar de // devolve 21.0, um número com
+vírgula. E, com números enormes, ele perde precisão.

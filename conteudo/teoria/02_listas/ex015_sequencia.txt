@@ -1,0 +1,20 @@
+Lembrar só do necessário
+
+Para saber a maior sequência, não é preciso guardar todas. Bastam dois
+números: a sequência de agora e a melhor até aqui.
+
+Esse jeito de pensar, "o que preciso lembrar ao chegar no próximo item?",
+resolve muita coisa em uma passada. O segundo maior de uma lista, por exemplo,
+também pede só dois números:
+
+    maior = segundo = float("-inf")
+    for n in numeros:
+        if n > maior:
+            segundo = maior
+            maior = n
+        elif n > segundo:
+            segundo = n
+
+Onde se erra: atualizar o melhor só quando a sequência termina. Se ela vai até
+o último dia, ninguém avisa que terminou, e a resposta sai errada. Atualizando
+a cada dia de sol, isso não acontece.

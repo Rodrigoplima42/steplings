@@ -1,0 +1,6 @@
+Aperte v. A linha de cima mostra as chamadas: potencia(3, 4) é calculada, e depois tudo de
+novo.
+~
+Guarde o resultado da chamada em uma variável e multiplique a variável por ela mesma.
+~
+São duas linhas: metade = potencia(base, n // 2) e quadrado = metade * metade

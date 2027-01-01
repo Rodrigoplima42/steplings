@@ -1,0 +1,5 @@
+A função responde ["Escola", "Casa"]. Os lugares estão certos. E a ordem?
+~
+Uma fatia com passo -1 devolve a lista de trás para a frente: lista[::-1].
+~
+A última linha: return caminho[::-1]

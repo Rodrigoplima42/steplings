@@ -1,0 +1,18 @@
+O leitor e o escritor
+
+Nem sempre os dois ponteiros começam nas pontas. Aqui eles andam para o mesmo
+lado, com velocidades diferentes: um lê tudo, e o outro só avança quando há
+algo para guardar.
+
+Tudo o que está antes do escreve já está pronto. Essa frase, que continua
+verdadeira em todas as voltas, tem nome: invariante. Quando um laço está
+confuso, vale perguntar "o que é sempre verdade aqui?".
+
+O mesmo desenho serve para tirar repetidos de uma lista em ordem ou para
+apagar os espaços de um texto:
+
+    ler:       a _ b _ _ c
+    escrever:  a b c
+
+Onde se erra: usar lista.remove(0) em um laço. Cada remove procura desde o
+começo e empurra os outros, e o que era O(n) vira O(n²).

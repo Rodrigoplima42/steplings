@@ -1,0 +1,6 @@
+Antes desta linha, melhor[p] guarda o valor sem o objeto novo. Se ele era 8 e levando vale
+7, o que é melhor?
+~
+O max(a, b) devolve o maior. As duas opções são melhor[p] e levando.
+~
+A linha certa é: melhor[p] = max(melhor[p], levando)

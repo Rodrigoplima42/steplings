@@ -1,0 +1,22 @@
+Percorrer um grafo
+
+Em uma árvore, descendo sempre, ninguém é visitado duas vezes. Em um grafo há
+voltas: Ana conhece Rui, que conhece Ana. Por isso é obrigatório anotar quem já
+foi visitado.
+
+A receita serve para quase tudo:
+
+    comece com um ponto na lista de espera
+    enquanto houver alguém esperando:
+        tire um
+        ponha os vizinhos que ainda não foram vistos
+
+O custo é O(pontos + ligações): cada ponto entra na espera uma vez, e cada
+ligação é olhada uma vez de cada lado.
+
+Este grafo tem duas partes que não se falam. Cada uma se chama componente. É
+assim que uma rede social sabe que dois grupos não têm nenhum conhecido em
+comum.
+
+Onde se erra: anotar só na hora de tirar da espera. Até lá, a mesma pessoa pode
+entrar várias vezes, e o trabalho cresce.

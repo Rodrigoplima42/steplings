@@ -1,0 +1,6 @@
+Assar espera misturar e untar. Depois das duas, esperam["assar"] vale 0. O que deveria
+acontecer com assar?
+~
+É preciso conferir logo depois de diminuir, com um if, e usar append em prontas.
+~
+Duas linhas: if esperam[depois] == 0: e, dentro, prontas.append(depois)

@@ -1,0 +1,21 @@
+Conjuntos
+
+O conjunto não guarda repetidos nem ordem. Em troca, responde na hora se algo
+está nele. Ele também sabe fazer as contas da escola:
+
+    a = {1, 2, 3}
+    b = {3, 4}
+    a & b      # {3}            nos dois
+    a | b      # {1, 2, 3, 4}   em algum
+    a - b      # {1, 2}         só no primeiro
+
+Este exercício inteiro poderia ser set(festa) & set(casamento), se a ordem dos
+nomes não importasse.
+
+Criar o conjunto percorre a lista uma vez. Por isso ele fica antes do laço:
+
+    n nomes × m nomes      O(n × m)
+    com o conjunto         O(n + m)
+
+Onde se erra: escrever if nome in set(casamento) dentro do laço. O conjunto é
+criado de novo a cada volta, e fica pior do que a lista.

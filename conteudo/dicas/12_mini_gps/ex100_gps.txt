@@ -1,0 +1,5 @@
+O GPS não conhece nenhum lugar chamado "Prassa". O que já é feito com a partida resolve.
+~
+É uma linha igual à de cima, com destino no lugar de partida.
+~
+A linha que falta: destino = quis_dizer(ruas, destino)

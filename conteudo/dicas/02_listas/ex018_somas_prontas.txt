@@ -1,0 +1,7 @@
+O acumulado[2] vale 4: é o que foi vendido antes do dia 2, sem contar o dia 2. Para
+incluir o dia 2, que posição tem o valor certo?
+~
+O acumulado tem um item a mais que as vendas. O total até o dia 2, com ele, é o
+acumulado[3].
+~
+A linha certa é: total = acumulado[ultimo + 1] - acumulado[primeiro]

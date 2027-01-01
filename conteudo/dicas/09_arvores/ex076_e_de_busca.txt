@@ -1,0 +1,6 @@
+Tudo o que está à esquerda do 5 precisa ser menor que quanto?
+~
+Compare com a linha de baixo: para a direita, o mínimo vira no.valor. Para a esquerda, é o
+máximo que muda.
+~
+A linha certa é: esquerda_certa = de_busca(no.esquerda, minimo, no.valor)

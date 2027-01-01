@@ -1,0 +1,6 @@
+Em "SCSCS", o sol nunca durou dois dias. Mas a função diz 3. O que ela deveria ter feito no
+primeiro C?
+~
+Falta o outro lado do if: o que fazer quando o dia não é de sol.
+~
+Duas linhas: else: e, dentro dele, seguidos = 0

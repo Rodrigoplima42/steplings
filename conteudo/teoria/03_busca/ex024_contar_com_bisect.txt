@@ -1,0 +1,20 @@
+Fim menos começo
+
+Quando o fim é "logo depois do último", a conta fica limpa: o tamanho é fim -
+começo, sem + 1. O Python inteiro segue esse costume:
+
+    len(range(3, 7))          # 7 - 3 = 4
+    "abacaxi"[2:5]            # 5 - 2 = 3 letras
+
+E, se não há nenhum, o começo e o fim são iguais, e a conta dá 0, sem precisar
+de um caso especial.
+
+A mesma dupla responde "quantos entre 18 e 30 anos?":
+
+    bisect_right(idades, 30) - bisect_left(idades, 18)
+
+Dois cortes de O(log n) no lugar de olhar 5.000 pessoas.
+
+Onde se erra: ordenar a lista a cada pergunta para poder usar o bisect.
+Ordenar custa mais do que o count. Só compensa quando se ordena uma vez e se
+pergunta muitas.

@@ -1,0 +1,5 @@
+Quem passou a batata continua na brincadeira. Mas, depois do popleft, onde a criança está?
+~
+O fim da roda é o fim do deque. O método que põe lá é o append.
+~
+A linha que falta: roda.append(crianca)

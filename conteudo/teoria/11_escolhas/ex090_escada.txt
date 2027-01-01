@@ -1,0 +1,23 @@
+Programação dinâmica
+
+O nome é estranho e não ajuda: quem o criou escolheu algo que soasse
+importante. A ideia é simples:
+
+    1. descubra como a resposta depende de respostas menores
+    2. comece pelas menores e anote cada uma em uma tabela
+    3. use as anotadas para calcular a próxima
+
+É a mesma economia do Fibonacci com memória, só que ao contrário. Lá, a função
+partia do grande e guardava o que ia descobrindo. Aqui, a tabela é preenchida
+do pequeno para o grande, sem recursão.
+
+Os números desta escada, aliás, são os de Fibonacci.
+
+    degraus    1   2   3   4   5   6
+    jeitos     1   2   3   5   8  13
+
+Como só as duas últimas respostas são usadas, daria para guardar duas variáveis
+no lugar da tabela inteira.
+
+Onde se erra: preencher a tabela na ordem errada. Quando uma casa é calculada,
+as de que ela depende já precisam estar prontas.

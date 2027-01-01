@@ -1,0 +1,6 @@
+Procurar um nome em uma lista de papel é olhar linha por linha. O que você usou no
+exercício dos inscritos repetidos para não fazer isso?
+~
+Um conjunto se cria a partir de uma lista com set(lista).
+~
+A linha certa é: foram = set(casamento)

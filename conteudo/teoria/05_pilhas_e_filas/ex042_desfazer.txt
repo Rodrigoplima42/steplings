@@ -1,0 +1,19 @@
+Guardar o caminho de volta
+
+O Ctrl+Z desfaz a mudança mais recente primeiro. É uma pilha.
+
+E o refazer? Os editores usam duas pilhas. Ao desfazer, o texto atual vai para
+a segunda. Ao refazer, ele volta:
+
+    desfazer:   antes  ->  texto  ->  depois
+    refazer:    antes  <-  texto  <-  depois
+
+Quando você digita algo novo depois de desfazer, a segunda pilha é apagada. Por
+isso não dá mais para refazer: aquele futuro deixou de existir.
+
+Guardar o texto inteiro a cada letra gasta memória. Editores de verdade
+guardam só a mudança, como "inseriu a na posição 7", e sabem fazer o contrário
+dela.
+
+Onde se erra: usar antes[-1] em vez do pop. O texto volta, mas a cópia continua
+na pilha, e o segundo desfazer fica no mesmo lugar.

@@ -1,0 +1,20 @@
+Quicksort
+
+No merge sort, dividir é fácil, e o trabalho está em juntar. No quicksort é o
+contrário: o trabalho está em separar, e juntar é só pôr um lado depois do
+outro.
+
+O custo depende da sorte com o pivô:
+
+    pivô perto do meio       divide bem: O(n log n)
+    pivô sempre na ponta     tira um por vez: O(n²)
+
+Por isso não se usa o primeiro item como pivô: com uma lista já em ordem, ele
+seria sempre o menor. Pegar o do meio ou um sorteado evita esse azar quase
+sempre.
+
+Esta versão cria listas novas, o que é claro de ler. A versão clássica separa
+no lugar, com a função do exercício anterior, e gasta menos memória.
+
+Onde se erra: pôr os iguais junto com os maiores. Se todos forem iguais, a
+lista dos maiores fica do mesmo tamanho, e a recursão não termina.

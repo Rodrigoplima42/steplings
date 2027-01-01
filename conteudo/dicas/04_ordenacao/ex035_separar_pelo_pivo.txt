@@ -1,0 +1,6 @@
+Em [8, 3, 9, 1, 5], o primeiro menor que 5 é o 3. Ele deve ir para a posição 0, onde está o
+8. E o 8, para onde vai?
+~
+É a troca de sempre, entre lista[i] e lista[fronteira].
+~
+A linha que falta: lista[i], lista[fronteira] = lista[fronteira], lista[i]

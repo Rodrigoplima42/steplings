@@ -1,0 +1,26 @@
+Todas as possibilidades
+
+Cada item dobra a quantidade de respostas:
+
+    1 item        2
+    3 itens       8
+    10 itens      1.024
+    30 itens      mais de 1 bilhão
+
+É O(2ⁿ). Testar todas as combinações, a chamada força bruta, só serve para uns
+20 itens. Muitos algoritmos inteligentes existem para fugir disso, como o da
+mochila, mais adiante.
+
+O desenho das escolhas é uma árvore: em cada andar, um item; em cada galho,
+"leva" ou "não leva".
+
+O Python tem prontas as combinações de um tamanho fixo:
+
+    from itertools import combinations
+
+    list(combinations(["a", "b", "c"], 2))
+    # [("a", "b"), ("a", "c"), ("b", "c")]
+
+Onde se erra: trocar [[]] por [] no caso base. "Nenhum item" tem uma
+combinação, a vazia. Sem ela, não há onde pôr os outros, e o resultado é sempre
+uma lista vazia.

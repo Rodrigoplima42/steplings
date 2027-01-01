@@ -1,0 +1,6 @@
+Aperte v. Depois de virar a ligação do 1, ele aponta para None. Para onde o atual vai
+então?
+~
+O próximo nó foi guardado antes da virada, em uma variável que ninguém está usando.
+~
+A linha certa é: atual = seguinte

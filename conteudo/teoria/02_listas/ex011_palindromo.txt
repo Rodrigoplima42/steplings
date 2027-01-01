@@ -1,0 +1,21 @@
+Provar que não é mais fácil do que provar que é
+
+Para dizer "não é um palíndromo", basta um par diferente. Para dizer "é", é
+preciso ter conferido todos os pares. Por isso o return False fica dentro do
+laço, e o return True, depois dele.
+
+Muitas funções de conferir têm essa forma:
+
+    def todos_pares(numeros):
+        for n in numeros:
+            if n % 2 != 0:
+                return False
+        return True
+
+Também dá para escrever palavra == palavra[::-1]. É mais curto e resolve, mas
+cria uma cópia inteira e compara tudo, mesmo quando a primeira letra já é
+diferente.
+
+Onde se erra: em uma frase, os espaços, os acentos e as maiúsculas atrapalham.
+Quem quer aceitar "Socorram me subi no onibus em Marrocos" precisa limpar o
+texto antes.

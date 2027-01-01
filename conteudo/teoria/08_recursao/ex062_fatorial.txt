@@ -1,0 +1,25 @@
+Recursão
+
+Uma função recursiva tem duas partes:
+
+    o caso base        a resposta é imediata
+    o passo            reduz o problema e chama a si mesma
+
+Cada chamada espera a de dentro terminar. Na animação, a linha de cima mostra
+quem está esperando:
+
+    fatorial(3) espera fatorial(2)
+        fatorial(2) espera fatorial(1)
+            fatorial(1) espera fatorial(0)
+            1 × 1 = 1
+        2 × 1 = 2
+    3 × 2 = 6
+
+O segredo para escrever uma é confiar: suponha que a função já funciona para o
+caso menor e pense só no que falta para o atual.
+
+O Python permite umas 1.000 chamadas esperando ao mesmo tempo. Depois disso, dá
+RecursionError.
+
+Onde se erra: o caso base existe, mas nunca é atingido. Com n - 2 no passo, um
+número ímpar pularia o 0.

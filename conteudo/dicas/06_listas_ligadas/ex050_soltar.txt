@@ -1,0 +1,5 @@
+Em 4 → 7 → 9, para o 7 sair, o 4 precisa apontar para quem?
+~
+O que sai é anterior.proximo. O que vem depois dele é anterior.proximo.proximo.
+~
+A linha que falta: anterior.proximo = anterior.proximo.proximo

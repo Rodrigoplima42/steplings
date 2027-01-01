@@ -1,0 +1,5 @@
+Com [7, 7, 7], os menores e os maiores são listas vazias. Quantos 7 sobram na resposta?
+~
+Os iguais podem ser achados como os menores e os maiores, trocando só a comparação.
+~
+A linha certa é: iguais = [n for n in lista if n == pivo]

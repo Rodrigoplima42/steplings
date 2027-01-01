@@ -1,0 +1,6 @@
+O laço já passa pelas 4 linhas. Em cada uma, a casa que interessa é a da mesma coluna.
+~
+É parecido com o que está mais abaixo, para o quadrado: compare a casa com n e devolva
+False se forem iguais.
+~
+Duas linhas dentro do for: if jogo[l][coluna] == n: e, dentro, return False

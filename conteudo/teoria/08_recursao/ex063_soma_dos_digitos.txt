@@ -1,0 +1,25 @@
+Descascar o problema
+
+Muitas recursões têm este formato: resolva um pedacinho e entregue o resto para
+a próxima chamada.
+
+    472  ->  2  e resta  47
+     47  ->  7  e resta   4
+      4  ->  acabou
+
+Com textos e listas, o pedacinho costuma ser o primeiro item:
+
+    def tamanho(texto):
+        if texto == "":
+            return 0
+        return 1 + tamanho(texto[1:])
+
+Um número com d dígitos leva d chamadas. Como cada chamada divide por 10, o
+custo é O(log n), por maior que o número seja.
+
+Um laço faria a mesma coisa, e em Python costuma ser mais rápido. A recursão
+mostra a vantagem dela quando o problema se divide em mais de um pedaço, como
+nas próximas páginas.
+
+Onde se erra: passar para a chamada algo que não diminuiu. Ela precisa sempre
+chegar mais perto do caso base.

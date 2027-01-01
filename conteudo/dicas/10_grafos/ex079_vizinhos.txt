@@ -1,0 +1,5 @@
+Com a amizade ("Ana", "Rui"), a Ana ganhou o Rui na lista dela. E a lista do Rui?
+~
+Falta uma linha igual à de cima, trocando a e b de lugar.
+~
+A linha que falta: amigos.setdefault(b, []).append(a)

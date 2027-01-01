@@ -1,0 +1,5 @@
+[6, 3, 8, 1] vira [6, 3] e [8, 1]. O [6, 3] vira [6] e [3]. Faz sentido dividir o [6]?
+~
+O tamanho da lista é len(lista). Se for no máximo 1, não há nada a ordenar.
+~
+Duas linhas no começo: if len(lista) <= 1: e, dentro, return lista

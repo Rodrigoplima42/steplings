@@ -1,0 +1,22 @@
+A chave de ordenação
+
+O key recebe uma função que diz, para cada item, o que comparar. Os itens não
+mudam:
+
+    sorted(["Rui", "ana", "Bia"], key=str.lower)
+    # ["ana", "Bia", "Rui"]
+
+    sorted(["uva", "kiwi", "fi"], key=len)
+    # ["fi", "uva", "kiwi"]
+
+O sort do Python é estável: quando dois itens empatam, fica na frente quem já
+estava na frente. Isso permite ordenar em duas etapas, do critério menos
+importante para o mais importante:
+
+    times.sort(key=lambda t: t[0])                 # nome
+    times.sort(key=lambda t: t[1], reverse=True)   # pontos
+
+É o caminho quando não dá para usar o sinal de menos, como em textos.
+
+Onde se erra: ordenar números que estão guardados como texto. "10" vem antes
+de "9", porque a comparação é letra por letra.
