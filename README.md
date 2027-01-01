@@ -19,17 +19,31 @@ simples. Se ainda não sabe, comece pelo
 >   exercícios de Rust que deram origem à ideia. Este projeto não é oficial nem
 >   tem ligação com ele.
 
-Precisa do Python 3.12 ou mais novo. Não há mais nada para instalar.
+## O que instalar
+
+| Programa | Para quê | Confira com |
+|----------|----------|-------------|
+| **Python 3.12** ou mais novo | a linguagem do curso | `python3 --version` |
+
+No Fedora:
+
+```sh
+sudo dnf install python3
+```
+
+Em outra distribuição, instale os mesmos programas pelo gerenciador de pacotes e
+confira a versão. Se a de lá for mais antiga, veja [como instalar a nova](https://www.python.org/downloads/).
+Não há mais nenhuma dependência.
 
 ## Como usar
 
-Abra a pasta no seu editor e, em um terminal, rode:
-
 ```sh
+git clone https://github.com/Rodrigoplima42/steplings.git
+cd steplings
 ./steplings
 ```
 
-Deixe o programa aberto e edite o arquivo que ele indicar dentro de
+Abra a pasta no seu editor, deixe o programa aberto em um terminal e edite o arquivo que ele indicar dentro de
 `exercicios/`. A cada vez que você salva, ele roda de novo.
 
 | Tecla | O que faz |
